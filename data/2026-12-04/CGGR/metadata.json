@@ -1,0 +1,12 @@
+{
+  "ETF_Ticker": "CGGR",
+  "fund_name": "Capital Group Growth ETF",
+  "provider": "Capital Group",
+  "as_of_date": "2026-12-04",
+  "fetched_at": "2026-12-07T21:56:43.264952-05:00",
+  "source_url": "https://www.capitalgroup.com/api/investments/investment-service/v1/etfs/cggr/download/daily-holdings?audience=advisor",
+  "raw_filename": "daily-holdings",
+  "content_type": "application/octet-stream",
+  "sha256": "7ea533fec92a987485c61e5dc7d4554c06f61e9c258bc1d78dd05ba468a8d95c",
+  "normalized_rows": 99
+}
