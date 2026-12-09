@@ -1,0 +1,12 @@
+{
+  "ETF_Ticker": "DFAC",
+  "fund_name": "Dimensional U.S. Core Equity 2 ETF",
+  "provider": "Dimensional Fund Advisors",
+  "as_of_date": "2026-12-07",
+  "fetched_at": "2026-12-08T19:02:49.513423-05:00",
+  "source_url": "https://tools-blob.dimensional.com/etf/20261207/DFAC.csv",
+  "raw_filename": "DFAC.csv",
+  "content_type": "application/octet-stream",
+  "sha256": "ed0cd90472f82e840a12f7e589fe71b84b444d99713cf4caf3d2a49744ead5a7",
+  "normalized_rows": 2517
+}
