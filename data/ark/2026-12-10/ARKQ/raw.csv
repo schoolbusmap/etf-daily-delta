@@ -1,0 +1,39 @@
+date,fund,company,ticker,cusip,shares,market value ($),weight (%)
+12/10/2026,ARKQ,TESLA INC,TSLA,88160R101,"547,739","$191,171,865.78",12.39%
+12/10/2026,ARKQ,SPACE EXPLORATION TECHN-CL A,SPCX,84615Q103,"1,166,972","$161,018,796.56",10.44%
+12/10/2026,ARKQ,KRATOS DEFENSE & SECURITY,KTOS,50077B207,"2,445,263","$80,106,815.88",5.19%
+12/10/2026,ARKQ,ROCKET LAB CORP,RKLB,773121108,"1,280,810","$74,363,828.60",4.82%
+12/10/2026,ARKQ,PALANTIR TECHNOLOGIES INC-A,PLTR,69608A108,"354,070","$66,710,328.70",4.33%
+12/10/2026,ARKQ,AEROVIRONMENT INC,AVAV,008073108,"463,872","$64,965,273.60",4.21%
+12/10/2026,ARKQ,ALPHABET INC-CL C,GOOG,02079K107,"226,083","$62,984,462.97",4.08%
+12/10/2026,ARKQ,AMAZON.COM INC,AMZN,023135106,"237,864","$61,261,873.20",3.97%
+12/10/2026,ARKQ,NVIDIA CORP,NVDA,67066G104,"449,432","$59,693,558.24",3.87%
+12/10/2026,ARKQ,L3HARRIS TECHNOLOGIES INC,LHX,502431109,"210,095","$55,360,032.50",3.59%
+12/10/2026,ARKQ,TERADYNE INC,TER,880770102,"226,594","$51,812,984.04",3.36%
+12/10/2026,ARKQ,ADVANCED MICRO DEVICES,AMD,007903107,"98,086","$42,946,955.10",2.78%
+12/10/2026,ARKQ,DEERE & CO,DE,244199105,"62,373","$41,408,187.24",2.68%
+12/10/2026,ARKQ,ARCHER AVIATION INC-A,ACHR,03945R102,"12,632,278","$40,549,612.38",2.63%
+12/10/2026,ARKQ,TAIWAN SEMICONDUCTOR-SP ADR,TSM,874039100,"119,001","$40,504,355.61",2.63%
+12/10/2026,ARKQ,TRIMBLE INC,TRMB,896239100,"649,300","$35,360,878.00",2.29%
+12/10/2026,ARKQ,ANTHROPIC PBC-CL A,ANT,03703U107,"279,898","$33,159,516.06",2.15%
+12/10/2026,ARKQ,INTUITIVE MACHINES INC,LUNR,46125A100,"3,133,496","$32,118,334.00",2.08%
+12/10/2026,ARKQ,SYMBOTIC INC,SYM UQ,87151X101,"845,931","$30,106,684.29",1.95%
+12/10/2026,ARKQ,INTUITIVE SURGICAL INC,ISRG,46120E602,"70,227","$28,977,767.01",1.88%
+12/10/2026,ARKQ,KOMATSU LTD -SPONS ADR,KMTUY,500458401,"760,855","$28,874,447.25",1.87%
+12/10/2026,ARKQ,BROADCOM INC,AVGO,11135F101,"84,882","$26,854,118.34",1.74%
+12/10/2026,ARKQ,BWX TECHNOLOGIES INC,BWXT,05605H100,"196,328","$26,529,802.64",1.72%
+12/10/2026,ARKQ,DOORDASH INC - A,DASH,25809K105,"144,356","$24,902,131.78",1.61%
+12/10/2026,ARKQ,CAMECO CORP,CCJ,13321L108,"332,324","$21,903,474.84",1.42%
+12/10/2026,ARKQ,JOBY AVIATION INC,JOBY,G65163100,"5,435,063","$20,055,382.47",1.30%
+12/10/2026,ARKQ,AURORA INNOVATION INC,AUR,051774107,"5,438,834","$19,525,414.06",1.27%
+12/10/2026,ARKQ,CATERPILLAR INC,CAT,149123101,"31,213","$17,943,417.31",1.16%
+12/10/2026,ARKQ,ELBIT SYSTEMS LTD,ESLT,M3760D101,"21,785","$16,425,018.60",1.06%
+12/10/2026,ARKQ,SYNOPSYS INC,SNPS,871607107,"30,289","$13,852,068.37",0.90%
+12/10/2026,ARKQ,X-ENERGY INC,XE,98386P102,"1,693,305","$13,343,243.40",0.87%
+12/10/2026,ARKQ,BAIDU INC - SPON ADR,BIDU,056752108,"190,753","$12,227,267.30",0.79%
+12/10/2026,ARKQ,OKLO INC,OKLO,02156V109,"618,534","$12,185,119.80",0.79%
+12/10/2026,ARKQ,WERIDE INC-ADR,WRD,950915108,"3,860,127","$11,889,191.16",0.77%
+12/10/2026,ARKQ,KODIAK AI INC,KDK,500081104,"8,374,740","$10,468,425.00",0.68%
+12/10/2026,ARKQ,PONY AI INC,PONY,732908108,"3,026,885","$9,141,192.70",0.59%
+12/10/2026,ARKQ,GOLDMAN FS TRSY OBLIG INST 468,,X9USDGSFT,"1,649,916","$1,649,916.48",0.11%
+"Investors should carefully consider the investment objectives and risks as well as charges and expenses of an ARK ETF before investing. This and other information are contained in the ARK ETFs' prospectuses, which may be obtained on ark-funds.com. The prospectus should be read carefully before investing. An investment in an ARK ETF is subject to risks and you can lose money on your investment in an ARK ETF. There can be no assurance that the ARK ETFs will achieve their investment objectives. The ARK ETFs’ portfolios are more volatile than broad market averages. The ARK ETFs also have specific risks, which are described in the ARK ETFs' prospectuses.Shares of the ARK ETFs may be bought or sold throughout the day at their market price on the exchange on which they are listed. The market price of an ARK ETF's shares may be at, above or below the ARK ETF’s net asset value (""NAV"") and will fluctuate with changes in the NAV as well as supply and demand in the market for the shares. The market price of ARK ETF shares may differ significantly from their NAV during periods of market volatility. Shares of the ARK ETFs may only be redeemed directly with the ARK ETFs at NAV by Authorized Participants, in very large creation units. There can be no guarantee that an active trading market for ARK ETF shares will develop or be maintained, or that their listing will continue or remain unchanged. Buying or selling ARK ETF shares on an exchange may require the payment of brokerage commissions and frequent trading may incur brokerage costs that detract significantly from investment returns. Not FDIC Insured – No Bank Guarantee – May Lose ValueAll statements made regarding companies, securities or other financial information are strictly beliefs and points of view held by ARK Investment Management LLC and/or ARK ETF Trust and are not endorsements by ARK of any company or security or recommendations by ARK to buy, sell or hold any security. Holdings are subject to change without notice.Foreside Fund Services, LLC, distributor.© 2026. ARK ETF Trust. No part of this material may be reproduced in any form, or referred to in any other publication, without written permission."
