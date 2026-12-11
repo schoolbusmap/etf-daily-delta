@@ -1,0 +1,42 @@
+date,fund,company,ticker,cusip,shares,market value ($),weight (%)
+12/11/2026,ARKF,SHOPIFY INC - CLASS A,SHOP,82509L107,"385,701","$56,389,486.20",9.41%
+12/11/2026,ARKF,BLOCK INC,XYZ,852234103,"751,191","$55,362,776.70",9.24%
+12/11/2026,ARKF,META PLATFORMS INC-CLASS A,META,30303M102,"52,682","$34,208,529.88",5.71%
+12/11/2026,ARKF,OPENAI GROUP PBC SERIES C,,PPOPENAIC,"31,991","$31,737,065.04",5.30%
+12/11/2026,ARKF,ROBINHOOD MARKETS INC - A,HOOD,770700102,"421,060","$29,137,352.00",4.86%
+12/11/2026,ARKF,AMAZON.COM INC,AMZN,023135106,"116,223","$29,042,965.47",4.85%
+12/11/2026,ARKF,TOAST INC-CLASS A,TOST,888787108,"847,416","$27,464,752.56",4.58%
+12/11/2026,ARKF,CIRCLE INTERNET GROUP INC,CRCL,172573107,"585,831","$26,877,926.28",4.49%
+12/11/2026,ARKF,COINBASE GLOBAL INC -CLASS A,COIN,19260Q107,"255,273","$25,677,911.07",4.29%
+12/11/2026,ARKF,AIRBNB INC-CLASS A,ABNB,009066101,"108,904","$20,045,959.28",3.35%
+12/11/2026,ARKF,ROBLOX CORP -CLASS A,RBLX,771049103,"272,803","$19,003,456.98",3.17%
+12/11/2026,ARKF,MERCADOLIBRE INC,MELI,58733R102,"13,042","$18,519,640.00",3.09%
+12/11/2026,ARKF,PALANTIR TECHNOLOGIES INC-A,PLTR,69608A108,"101,125","$18,290,478.75",3.05%
+12/11/2026,ARKF,ARK BITCOIN ETF HOLDCO (ARKF),,MM005473T,"1,138,282","$17,848,261.76",2.98%
+12/11/2026,ARKF,SPOTIFY TECHNOLOGY SA,SPOT,L8681T102,"21,334","$13,563,517.18",2.26%
+12/11/2026,ARKF,SOFI TECHNOLOGIES INC,SOFI,83406F102,"1,044,925","$13,218,301.25",2.21%
+12/11/2026,ARKF,NU HOLDINGS LTD/CAYMAN ISL-A,NU UN,G6683N103,"1,025,961","$12,547,503.03",2.09%
+12/11/2026,ARKF,KALSHI INC.,,PPKALSHIC,"11,252","$11,998,909.34",2.00%
+12/11/2026,ARKF,ADYEN NV,ADYEN,BZ1HM42,"12,654","$11,130,140.07",1.86%
+12/11/2026,ARKF,ANTHROPIC PBC-CL A,ANT,03703U107,"95,361","$11,080,948.20",1.85%
+12/11/2026,ARKF,KLARNA GROUP PLC,KLAR,G5279N105,"715,646","$10,562,934.96",1.76%
+12/11/2026,ARKF,BULLISH,BLSH,G16910120,"494,100","$10,119,168.00",1.69%
+12/11/2026,ARKF,DOORDASH INC - A,DASH,25809K105,"59,369","$9,877,814.22",1.65%
+12/11/2026,ARKF,SEA LTD-ADR,SE,81141R100,"134,705","$9,359,303.40",1.56%
+12/11/2026,ARKF,ADVANCED MICRO DEVICES,AMD,007903107,"22,405","$9,128,917.25",1.52%
+12/11/2026,ARKF,NVIDIA CORP,NVDA,67066G104,"70,633","$8,869,385.81",1.48%
+12/11/2026,ARKF,CROWDSTRIKE HOLDINGS INC - A,CRWD,22788C105,"37,536","$8,804,819.52",1.47%
+12/11/2026,ARKF,FUTU HOLDINGS LTD-ADR,FUTU,36118L106,"94,935","$8,366,621.55",1.40%
+12/11/2026,ARKF,BITMINE IMMERSION TECHNOLOGI,BMNR,09175A206,"649,186","$7,563,016.90",1.26%
+12/11/2026,ARKF,ALPHABET INC-CL C,GOOG,02079K107,"24,538","$6,584,526.92",1.10%
+12/11/2026,ARKF,CLOUDFLARE INC - CLASS A,NET,18915M107,"19,312","$6,389,761.44",1.07%
+12/11/2026,ARKF,GENIUS SPORTS LTD,GENI,G3934V109,"1,159,286","$6,434,037.30",1.07%
+12/11/2026,ARKF,SECURITIZE CORP,SECZ,81517B101,"1,042,846","$5,579,226.10",0.93%
+12/11/2026,ARKF,ETORO GROUP LTD-A,ETOR,G32089107,"249,934","$4,483,815.96",0.75%
+12/11/2026,ARKF,PAYPAY CORP,PAYP,70450C101,"208,300","$2,755,809.00",0.46%
+12/11/2026,ARKF,GOLDMAN FS TRSY OBLIG INST 468,,X9USDGSFT,"621,566","$621,565.65",0.10%
+12/11/2026,ARKF,CANTON STRATEGIC HOLDINGS IN,CNTN,432705309,"344,763","$396,477.45",0.07%
+12/11/2026,ARKF,BRERA HOLDINGS PLC WTS,,BREADUMMY,"78,805","$56,739.82",0.01%
+12/11/2026,ARKF,3IQ ETHER STAKING ETF,ETHQ/U,BQ84B35,755,"$4,288.40",0.00%
+12/11/2026,ARKF,3IQ SOLANA STAKING ETF,SOLQ/U,BTRDQ40,"4,490","$21,911.20",0.00%
+"Investors should carefully consider the investment objectives and risks as well as charges and expenses of an ARK ETF before investing. This and other information are contained in the ARK ETFs' prospectuses, which may be obtained on ark-funds.com. The prospectus should be read carefully before investing. An investment in an ARK ETF is subject to risks and you can lose money on your investment in an ARK ETF. There can be no assurance that the ARK ETFs will achieve their investment objectives. The ARK ETFs’ portfolios are more volatile than broad market averages. The ARK ETFs also have specific risks, which are described in the ARK ETFs' prospectuses.Shares of the ARK ETFs may be bought or sold throughout the day at their market price on the exchange on which they are listed. The market price of an ARK ETF's shares may be at, above or below the ARK ETF’s net asset value (""NAV"") and will fluctuate with changes in the NAV as well as supply and demand in the market for the shares. The market price of ARK ETF shares may differ significantly from their NAV during periods of market volatility. Shares of the ARK ETFs may only be redeemed directly with the ARK ETFs at NAV by Authorized Participants, in very large creation units. There can be no guarantee that an active trading market for ARK ETF shares will develop or be maintained, or that their listing will continue or remain unchanged. Buying or selling ARK ETF shares on an exchange may require the payment of brokerage commissions and frequent trading may incur brokerage costs that detract significantly from investment returns. Not FDIC Insured – No Bank Guarantee – May Lose ValueAll statements made regarding companies, securities or other financial information are strictly beliefs and points of view held by ARK Investment Management LLC and/or ARK ETF Trust and are not endorsements by ARK of any company or security or recommendations by ARK to buy, sell or hold any security. Holdings are subject to change without notice.Foreside Fund Services, LLC, distributor.© 2026. ARK ETF Trust. No part of this material may be reproduced in any form, or referred to in any other publication, without written permission."
