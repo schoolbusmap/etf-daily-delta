@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-11T17:13:21.513848+00:00",
+  "generated_at_utc": "2026-12-12T16:20:50.916311+00:00",
   "source": "ARK official Full Holdings CSV",
   "funds": {
     "ARKK": {
@@ -11,7 +11,7 @@
       "saved": false,
       "sha256": "e7f23bae22685a177bd523448459f9a5196c321b96e5f6fe36ccbfc2bd81e607",
       "content_type": "application/octet-stream",
-      "fetched_at_utc": "2026-12-11T17:13:20.151431+00:00"
+      "fetched_at_utc": "2026-12-12T16:20:49.385487+00:00"
     },
     "ARKQ": {
       "fund": "ARKQ",
@@ -22,7 +22,7 @@
       "saved": false,
       "sha256": "af88c075e7278738ff914251abc3bc470fbcb581c7c93515ceb807d4473ad75e",
       "content_type": "application/octet-stream",
-      "fetched_at_utc": "2026-12-11T17:13:20.533487+00:00"
+      "fetched_at_utc": "2026-12-12T16:20:50.001265+00:00"
     },
     "ARKW": {
       "fund": "ARKW",
@@ -33,7 +33,7 @@
       "saved": false,
       "sha256": "5841809321c54e519c2aa08f97436c4db2a1a9636efd7748e9bb8d724ef993e3",
       "content_type": "application/octet-stream",
-      "fetched_at_utc": "2026-12-11T17:13:20.749159+00:00"
+      "fetched_at_utc": "2026-12-12T16:20:50.118249+00:00"
     },
     "ARKG": {
       "fund": "ARKG",
@@ -44,7 +44,7 @@
       "saved": false,
       "sha256": "1b000b6c373fbc9293a49514f5335b49f5c5a4eaad9328427f6347322cc0e982",
       "content_type": "application/octet-stream",
-      "fetched_at_utc": "2026-12-11T17:13:20.946812+00:00"
+      "fetched_at_utc": "2026-12-12T16:20:50.228634+00:00"
     },
     "ARKF": {
       "fund": "ARKF",
@@ -55,7 +55,7 @@
       "saved": false,
       "sha256": "ff87f2270973821f31603a880e4cfd3552e5b7f850a12680ecb4a37d9642921c",
       "content_type": "application/octet-stream",
-      "fetched_at_utc": "2026-12-11T17:13:21.235374+00:00"
+      "fetched_at_utc": "2026-12-12T16:20:50.760676+00:00"
     },
     "ARKX": {
       "fund": "ARKX",
@@ -66,7 +66,7 @@
       "saved": false,
       "sha256": "9823f584a7b91370d640a45627687c9b4e69cf38aaaa9f208cd86613b27ff9ac",
       "content_type": "application/octet-stream",
-      "fetched_at_utc": "2026-12-11T17:13:21.513794+00:00"
+      "fetched_at_utc": "2026-12-12T16:20:50.916245+00:00"
     }
   },
   "notes": [
