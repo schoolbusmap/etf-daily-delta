@@ -3,10 +3,10 @@
   "fund_name": "JPMorgan Equity Premium Income ETF",
   "provider": "J.P. Morgan Asset Management",
   "as_of_date": "2026-12-15",
-  "fetched_at": "2026-12-16T01:30:42.704460-05:00",
+  "fetched_at": "2026-12-16T16:41:20.781589-05:00",
   "source_url": "https://am.jpmorgan.com/FundsMarketingHandler/excel?country=us&cusip=46641Q332&locale=en-US&role=adv&type=dailyETFHoldings",
   "raw_filename": "JPMorgan-Equity-Premium-Income-ETF-ETF-Shares-Holdings-12-15-2026.xlsx",
   "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet;charset=UTF-8",
-  "sha256": "b05eea4c27195354b8a57bf09797a856e7485ab0ccea22d242bbdb740828550f",
+  "sha256": "a92b0b354ef501fa941582dfad3850ba74fca063470ec861bb5db30e86ad9013",
   "normalized_rows": 122
 }
