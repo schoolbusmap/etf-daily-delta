@@ -1,0 +1,12 @@
+{
+  "ETF_Ticker": "BLOK",
+  "fund_name": "Amplify Transformational Data Sharing ETF",
+  "provider": "Amplify ETFs",
+  "as_of_date": "2026-12-18",
+  "fetched_at": "2026-12-18T13:06:15.734323-05:00",
+  "source_url": "https://amplifyetfs.com/blok-holdings/",
+  "raw_filename": "blok-browser.html",
+  "content_type": "text/html",
+  "sha256": "1f7d839a5faa6325e4a85a17291cb57df76b3f7e9952322898ea3bcccf9f255e",
+  "normalized_rows": 48
+}
