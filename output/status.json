@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-24T14:30:07.554081-05:00",
+  "generated_at": "2026-12-25T14:17:15.935278-05:00",
   "timezone": "America/New_York",
   "sources": {
     "JEPI": {
       "fetch": "ok",
       "provider": "J.P. Morgan Asset Management",
-      "as_of_date": "2026-12-23",
+      "as_of_date": "2026-12-24",
       "rows": 119,
       "source_url": "https://am.jpmorgan.com/FundsMarketingHandler/excel?country=us&cusip=46641Q332&locale=en-US&role=adv&type=dailyETFHoldings",
-      "sha256": "9ab6078e36b0b27387d54384ac021a88e8493732794bae41aeb2973cef6b057c",
+      "sha256": "ce0b973e3eb660ac90c58168e872206ecc3cff84268f4e22f2a610092b6be22b",
       "state": "delta_ready",
-      "latest_as_of": "2026-12-23",
-      "previous_as_of": "2026-12-22",
-      "trade_rows": 118
+      "latest_as_of": "2026-12-24",
+      "previous_as_of": "2026-12-23",
+      "trade_rows": 117
     },
     "DFAC": {
       "fetch": "ok",
@@ -20,7 +20,7 @@
       "as_of_date": "2026-12-23",
       "rows": 2500,
       "source_url": "https://tools-blob.dimensional.com/etf/20261223/DFAC.csv",
-      "sha256": "7c8c8a310951e4c92c3a2de20fddaa888b4ff37fd841d43bb79c0c09e5b7dc36",
+      "sha256": "04f61c8acd9f2e2210b859474329fbebd76144ccd565392e56196187aaada02e",
       "state": "delta_ready",
       "latest_as_of": "2026-12-23",
       "previous_as_of": "2026-12-22",
@@ -32,7 +32,7 @@
       "as_of_date": "2026-12-23",
       "rows": 101,
       "source_url": "https://www.capitalgroup.com/api/investments/investment-service/v1/etfs/cggr/download/daily-holdings?audience=advisor",
-      "sha256": "92d37d84bd426188b4b30a8ed7cd9733099ed6709e5014f83e90b00d43e63718",
+      "sha256": "53fa5bebb269031da94b9240ef8a1f43dafe47aaa87b04b98f8fc75639aaa28b",
       "state": "delta_ready",
       "latest_as_of": "2026-12-23",
       "previous_as_of": "2026-12-22",
@@ -53,13 +53,13 @@
     "BLOK": {
       "fetch": "ok",
       "provider": "Amplify ETFs",
-      "as_of_date": "2026-12-24",
+      "as_of_date": "2026-12-28",
       "rows": 48,
       "source_url": "https://amplifyetfs.com/blok-holdings/",
-      "sha256": "e1fbbe77a8d60195d5052aec91cc9b5d1f41bef43353bb64c62a67e9f1798a17",
+      "sha256": "1bb3a40dadf426e4ef327830affb55c3a1ce5db79530e7ba333d0695318c8b03",
       "state": "delta_ready",
-      "latest_as_of": "2026-12-24",
-      "previous_as_of": "2026-12-23",
+      "latest_as_of": "2026-12-28",
+      "previous_as_of": "2026-12-24",
       "trade_rows": 2
     }
   }
