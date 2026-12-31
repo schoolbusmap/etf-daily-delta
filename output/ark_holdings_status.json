@@ -1,28 +1,28 @@
 {
-  "generated_at_utc": "2026-12-30T08:42:11.052552+00:00",
+  "generated_at_utc": "2026-12-31T08:41:44.420905+00:00",
   "source": "ARK official Full Holdings CSV",
   "funds": {
     "ARKK": {
       "fund": "ARKK",
       "source_url": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_INNOVATION_ETF_ARKK_HOLDINGS.csv",
-      "reported_date": "2026-12-30",
-      "previous_reported_date": "2026-12-30",
+      "reported_date": "2026-12-31",
+      "previous_reported_date": "2026-12-31",
       "row_count": 40,
       "saved": false,
-      "sha256": "4d3978628cef6ba108c1c8bcec1c7a0a5cfa21403d572ca90cec44da7442c012",
+      "sha256": "37c44f427de09a7a848a12a50e43ce0963be4f6a4aafb7310a62c75d60f20fdc",
       "content_type": "application/octet-stream",
-      "fetched_at_utc": "2026-12-30T08:42:09.269415+00:00"
+      "fetched_at_utc": "2026-12-31T08:41:43.254522+00:00"
     },
     "ARKQ": {
       "fund": "ARKQ",
       "source_url": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_AUTONOMOUS_TECH._&_ROBOTICS_ETF_ARKQ_HOLDINGS.csv",
-      "reported_date": "2026-12-30",
-      "previous_reported_date": "2026-12-30",
+      "reported_date": "2026-12-31",
+      "previous_reported_date": "2026-12-31",
       "row_count": 36,
       "saved": false,
-      "sha256": "d4f3000e6ca46b45d4492a919d313afadf9c817578dea110da984b9f32890d86",
+      "sha256": "150b00588c7a5b75d822fb74fd959358cdae32994ddd7d88ff53f7f1d12b1d80",
       "content_type": "application/octet-stream",
-      "fetched_at_utc": "2026-12-30T08:42:09.482439+00:00"
+      "fetched_at_utc": "2026-12-31T08:41:43.467154+00:00"
     },
     "ARKW": {
       "fund": "ARKW",
@@ -33,40 +33,40 @@
       "saved": false,
       "sha256": "5841809321c54e519c2aa08f97436c4db2a1a9636efd7748e9bb8d724ef993e3",
       "content_type": "application/octet-stream",
-      "fetched_at_utc": "2026-12-30T08:42:09.698195+00:00"
+      "fetched_at_utc": "2026-12-31T08:41:43.760312+00:00"
     },
     "ARKG": {
       "fund": "ARKG",
       "source_url": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_GENOMIC_REVOLUTION_ETF_ARKG_HOLDINGS.csv",
-      "reported_date": "2026-12-30",
-      "previous_reported_date": "2026-12-30",
+      "reported_date": "2026-12-31",
+      "previous_reported_date": "2026-12-31",
       "row_count": 34,
       "saved": false,
-      "sha256": "6f652dda9139b35ff8292e6a3b8afb50722764ccd568d67e40b02acbb5ba0a44",
+      "sha256": "837c143f8003e6eed9ad611bf0039e934b610c9bbc077e61af7ef7346004935d",
       "content_type": "application/octet-stream",
-      "fetched_at_utc": "2026-12-30T08:42:10.556442+00:00"
+      "fetched_at_utc": "2026-12-31T08:41:43.978389+00:00"
     },
     "ARKF": {
       "fund": "ARKF",
       "source_url": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_BLOCKCHAIN_&_FINTECH_INNOVATION_ETF_ARKF_HOLDINGS.csv",
-      "reported_date": "2026-12-30",
-      "previous_reported_date": "2026-12-30",
+      "reported_date": "2026-12-31",
+      "previous_reported_date": "2026-12-31",
       "row_count": 35,
       "saved": false,
-      "sha256": "163ff645fda26380b47a90c21c4f2ef4ffdf9a43ca78b00df3f946a50881ab30",
+      "sha256": "69b5a4b9eaa0c13027de9abc5f24a6c635f86c9aa87274ee906d9c0900b0f147",
       "content_type": "application/octet-stream",
-      "fetched_at_utc": "2026-12-30T08:42:10.765474+00:00"
+      "fetched_at_utc": "2026-12-31T08:41:44.197528+00:00"
     },
     "ARKX": {
       "fund": "ARKX",
       "source_url": "https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_SPACE_&_DEFENSE_INNOVATION_ETF_ARKX_HOLDINGS.csv",
-      "reported_date": "2026-12-30",
-      "previous_reported_date": "2026-12-30",
+      "reported_date": "2026-12-31",
+      "previous_reported_date": "2026-12-31",
       "row_count": 31,
       "saved": false,
-      "sha256": "c5fa43722a9867cf17b99db1d75f7cec9b2f528475369e3ba9d6612a0e0753d5",
+      "sha256": "bd7db5fc64fd0b1f9696d977e68a802e6d8eb1e329b63c8bc73340226bd377c9",
       "content_type": "application/octet-stream",
-      "fetched_at_utc": "2026-12-30T08:42:11.052498+00:00"
+      "fetched_at_utc": "2026-12-31T08:41:44.420806+00:00"
     }
   },
   "notes": [
