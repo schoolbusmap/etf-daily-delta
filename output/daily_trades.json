@@ -1,1064 +1,1055 @@
 [
   {
-    "Date": "2026-12-30",
-    "ETF_Ticker": "JEPI",
-    "Stock_Ticker": "JIMXX",
-    "Company_Name": "JPMORGAN PRIME MONEY",
-    "Action": "Buy",
-    "Shares_Change": 2237842.0,
-    "Weight_Change": 0.02
-  },
-  {
-    "Date": "2026-12-30",
-    "ETF_Ticker": "JEPI",
-    "Stock_Ticker": "T",
-    "Company_Name": "AT&T INC COMMON STOCK USD",
-    "Action": "Buy",
-    "Shares_Change": 13021.0,
-    "Weight_Change": 0.0
-  },
-  {
-    "Date": "2026-12-30",
-    "ETF_Ticker": "JEPI",
-    "Stock_Ticker": "MDLZ",
-    "Company_Name": "MONDELEZ INTERNATIONAL",
-    "Action": "Buy",
-    "Shares_Change": 9425.0,
-    "Weight_Change": -0.02
-  },
-  {
-    "Date": "2026-12-30",
-    "ETF_Ticker": "JEPI",
-    "Stock_Ticker": "CMG",
-    "Company_Name": "CHIPOTLE MEXICAN GRILL",
-    "Action": "Buy",
-    "Shares_Change": 9048.0,
-    "Weight_Change": 0.01
-  },
-  {
-    "Date": "2026-12-30",
-    "ETF_Ticker": "JEPI",
-    "Stock_Ticker": "NEE",
-    "Company_Name": "NEXTERA ENERGY INC COMMON",
-    "Action": "Buy",
-    "Shares_Change": 8932.0,
-    "Weight_Change": 0.0
-  },
-  {
-    "Date": "2026-12-30",
-    "ETF_Ticker": "JEPI",
-    "Stock_Ticker": "NFLX",
-    "Company_Name": "NETFLIX INC COMMON STOCK",
-    "Action": "Buy",
-    "Shares_Change": 6757.0,
-    "Weight_Change": 0.0
-  },
-  {
-    "Date": "2026-12-30",
+    "Date": "2026-12-31",
     "ETF_Ticker": "JEPI",
     "Stock_Ticker": "SO",
     "Company_Name": "THE SOUTHERN COMPANY",
     "Action": "Buy",
-    "Shares_Change": 5916.0,
+    "Shares_Change": 105501.0,
     "Weight_Change": 0.01
   },
   {
-    "Date": "2026-12-30",
-    "ETF_Ticker": "JEPI",
-    "Stock_Ticker": "NAN",
-    "Company_Name": "SPX_8",
-    "Action": "Buy",
-    "Shares_Change": 5610.0,
-    "Weight_Change": 0.37
-  },
-  {
-    "Date": "2026-12-30",
-    "ETF_Ticker": "JEPI",
-    "Stock_Ticker": "NVDA",
-    "Company_Name": "NVIDIA CORP COMMON STOCK",
-    "Action": "Buy",
-    "Shares_Change": 5452.0,
-    "Weight_Change": -0.02
-  },
-  {
-    "Date": "2026-12-30",
-    "ETF_Ticker": "JEPI",
-    "Stock_Ticker": "SRE",
-    "Company_Name": "SEMPRA COMMON STOCK USD 0",
-    "Action": "Buy",
-    "Shares_Change": 4611.0,
-    "Weight_Change": 0.0
-  },
-  {
-    "Date": "2026-12-30",
-    "ETF_Ticker": "JEPI",
-    "Stock_Ticker": "EOG",
-    "Company_Name": "EOG RESOURCES INC COMMON",
-    "Action": "Buy",
-    "Shares_Change": 4582.0,
-    "Weight_Change": 0.01
-  },
-  {
-    "Date": "2026-12-30",
-    "ETF_Ticker": "JEPI",
-    "Stock_Ticker": "KO",
-    "Company_Name": "THE COCA-COLA COMPANY",
-    "Action": "Buy",
-    "Shares_Change": 4466.0,
-    "Weight_Change": 0.01
-  },
-  {
-    "Date": "2026-12-30",
-    "ETF_Ticker": "JEPI",
-    "Stock_Ticker": "MMM",
-    "Company_Name": "3M CO COMMON STOCK USD",
-    "Action": "Buy",
-    "Shares_Change": 4118.0,
-    "Weight_Change": 0.0
-  },
-  {
-    "Date": "2026-12-30",
-    "ETF_Ticker": "JEPI",
-    "Stock_Ticker": "PM",
-    "Company_Name": "PHILIP MORRIS",
-    "Action": "Buy",
-    "Shares_Change": 3828.0,
-    "Weight_Change": 0.01
-  },
-  {
-    "Date": "2026-12-30",
-    "ETF_Ticker": "JEPI",
-    "Stock_Ticker": "VZ",
-    "Company_Name": "VERIZON COMMUNICATIONS",
-    "Action": "Buy",
-    "Shares_Change": 3770.0,
-    "Weight_Change": 0.0
-  },
-  {
-    "Date": "2026-12-30",
-    "ETF_Ticker": "JEPI",
-    "Stock_Ticker": "ETR",
-    "Company_Name": "ENTERGY CORP COMMON STOCK",
-    "Action": "Buy",
-    "Shares_Change": 3683.0,
-    "Weight_Change": 0.01
-  },
-  {
-    "Date": "2026-12-30",
-    "ETF_Ticker": "JEPI",
-    "Stock_Ticker": "KDP",
-    "Company_Name": "KEURIG DR PEPPER INC",
-    "Action": "Buy",
-    "Shares_Change": 3567.0,
-    "Weight_Change": 0.0
-  },
-  {
-    "Date": "2026-12-30",
-    "ETF_Ticker": "JEPI",
-    "Stock_Ticker": "BMY",
-    "Company_Name": "BRISTOL-MYERS SQUIBB CO",
-    "Action": "Buy",
-    "Shares_Change": 3480.0,
-    "Weight_Change": -0.01
-  },
-  {
-    "Date": "2026-12-30",
-    "ETF_Ticker": "JEPI",
-    "Stock_Ticker": "C",
-    "Company_Name": "CITIGROUP INC COMMON",
-    "Action": "Buy",
-    "Shares_Change": 3335.0,
-    "Weight_Change": 0.0
-  },
-  {
-    "Date": "2026-12-30",
-    "ETF_Ticker": "JEPI",
-    "Stock_Ticker": "COP",
-    "Company_Name": "CONOCOPHILLIPS COMMON",
-    "Action": "Buy",
-    "Shares_Change": 3335.0,
-    "Weight_Change": 0.01
-  },
-  {
-    "Date": "2026-12-30",
-    "ETF_Ticker": "JEPI",
-    "Stock_Ticker": "AMZN",
-    "Company_Name": "AMAZON.COM INC COMMON",
-    "Action": "Buy",
-    "Shares_Change": 2987.0,
-    "Weight_Change": 0.01
-  },
-  {
-    "Date": "2026-12-30",
-    "ETF_Ticker": "JEPI",
-    "Stock_Ticker": "LOW",
-    "Company_Name": "LOWE'S COS INC COMMON",
-    "Action": "Buy",
-    "Shares_Change": 2726.0,
-    "Weight_Change": -0.02
-  },
-  {
-    "Date": "2026-12-30",
-    "ETF_Ticker": "JEPI",
-    "Stock_Ticker": "PEP",
-    "Company_Name": "PEPSICO INC COMMON STOCK",
-    "Action": "Buy",
-    "Shares_Change": 2726.0,
-    "Weight_Change": -0.01
-  },
-  {
-    "Date": "2026-12-30",
-    "ETF_Ticker": "JEPI",
-    "Stock_Ticker": "LRCX",
-    "Company_Name": "LAM RESEARCH CORP COMMON",
-    "Action": "Buy",
-    "Shares_Change": 2697.0,
-    "Weight_Change": -0.02
-  },
-  {
-    "Date": "2026-12-30",
-    "ETF_Ticker": "JEPI",
-    "Stock_Ticker": "VTR",
-    "Company_Name": "VENTAS INC REIT USD 0.25",
-    "Action": "Buy",
-    "Shares_Change": 2610.0,
-    "Weight_Change": 0.0
-  },
-  {
-    "Date": "2026-12-30",
-    "ETF_Ticker": "JEPI",
-    "Stock_Ticker": "RTX",
-    "Company_Name": "RTX CORP",
-    "Action": "Buy",
-    "Shares_Change": 2581.0,
-    "Weight_Change": 0.02
-  },
-  {
-    "Date": "2026-12-30",
-    "ETF_Ticker": "JEPI",
-    "Stock_Ticker": "JNJ",
-    "Company_Name": "JOHNSON & JOHNSON COMMON",
-    "Action": "Buy",
-    "Shares_Change": 2552.0,
-    "Weight_Change": 0.01
-  },
-  {
-    "Date": "2026-12-30",
-    "ETF_Ticker": "JEPI",
-    "Stock_Ticker": "WMT",
-    "Company_Name": "WALMART INC COMMON STOCK",
-    "Action": "Buy",
-    "Shares_Change": 2552.0,
-    "Weight_Change": 0.0
-  },
-  {
-    "Date": "2026-12-30",
-    "ETF_Ticker": "JEPI",
-    "Stock_Ticker": "ABBV",
-    "Company_Name": "ABBVIE INC COMMON STOCK",
-    "Action": "Buy",
-    "Shares_Change": 2465.0,
-    "Weight_Change": 0.0
-  },
-  {
-    "Date": "2026-12-30",
-    "ETF_Ticker": "JEPI",
-    "Stock_Ticker": "GOOGL",
-    "Company_Name": "ALPHABET INC-CL A -",
-    "Action": "Buy",
-    "Shares_Change": 2465.0,
-    "Weight_Change": 0.0
-  },
-  {
-    "Date": "2026-12-30",
-    "ETF_Ticker": "JEPI",
-    "Stock_Ticker": "HWM",
-    "Company_Name": "HOWMET AEROSPACE INC",
-    "Action": "Buy",
-    "Shares_Change": 2407.0,
-    "Weight_Change": 0.0
-  },
-  {
-    "Date": "2026-12-30",
-    "ETF_Ticker": "JEPI",
-    "Stock_Ticker": "AAPL",
-    "Company_Name": "APPLE INC COMMON STOCK",
-    "Action": "Buy",
-    "Shares_Change": 2320.0,
-    "Weight_Change": 0.01
-  },
-  {
-    "Date": "2026-12-30",
-    "ETF_Ticker": "JEPI",
-    "Stock_Ticker": "DIS",
-    "Company_Name": "THE WALT DISNEY COMPANY",
-    "Action": "Buy",
-    "Shares_Change": 2233.0,
-    "Weight_Change": 0.01
-  },
-  {
-    "Date": "2026-12-30",
-    "ETF_Ticker": "JEPI",
-    "Stock_Ticker": "AVGO",
-    "Company_Name": "BROADCOM INC COMMON STOCK",
-    "Action": "Buy",
-    "Shares_Change": 2175.0,
-    "Weight_Change": 0.01
-  },
-  {
-    "Date": "2026-12-30",
-    "ETF_Ticker": "JEPI",
-    "Stock_Ticker": "ROST",
-    "Company_Name": "ROSS STORES INC COMMON",
-    "Action": "Buy",
-    "Shares_Change": 2117.0,
-    "Weight_Change": 0.01
-  },
-  {
-    "Date": "2026-12-30",
-    "ETF_Ticker": "JEPI",
-    "Stock_Ticker": "APH",
-    "Company_Name": "AMPHENOL CORP COMMON",
-    "Action": "Buy",
-    "Shares_Change": 2030.0,
-    "Weight_Change": 0.0
-  },
-  {
-    "Date": "2026-12-30",
-    "ETF_Ticker": "JEPI",
-    "Stock_Ticker": "VRT",
-    "Company_Name": "VERTIV HOLDINGS CO",
-    "Action": "Buy",
-    "Shares_Change": 1885.0,
-    "Weight_Change": 0.0
-  },
-  {
-    "Date": "2026-12-30",
-    "ETF_Ticker": "JEPI",
-    "Stock_Ticker": "PGR",
-    "Company_Name": "PROGRESSIVE CORP/THE",
-    "Action": "Buy",
-    "Shares_Change": 1798.0,
-    "Weight_Change": 0.02
-  },
-  {
-    "Date": "2026-12-30",
-    "ETF_Ticker": "JEPI",
-    "Stock_Ticker": "V",
-    "Company_Name": "VISA INC COMMON STOCK USD",
-    "Action": "Buy",
-    "Shares_Change": 1769.0,
-    "Weight_Change": 0.01
-  },
-  {
-    "Date": "2026-12-30",
-    "ETF_Ticker": "JEPI",
-    "Stock_Ticker": "CHD",
-    "Company_Name": "CHURCH & DWIGHT CO INC",
-    "Action": "Buy",
-    "Shares_Change": 1740.0,
-    "Weight_Change": 0.0
-  },
-  {
-    "Date": "2026-12-30",
-    "ETF_Ticker": "JEPI",
-    "Stock_Ticker": "MNST",
-    "Company_Name": "MONSTER BEVERAGE CORP",
-    "Action": "Buy",
-    "Shares_Change": 1682.0,
-    "Weight_Change": 0.0
-  },
-  {
-    "Date": "2026-12-30",
-    "ETF_Ticker": "JEPI",
-    "Stock_Ticker": "MDT",
-    "Company_Name": "MEDTRONIC PLC COMMON",
-    "Action": "Buy",
-    "Shares_Change": 1653.0,
-    "Weight_Change": 0.01
-  },
-  {
-    "Date": "2026-12-30",
-    "ETF_Ticker": "JEPI",
-    "Stock_Ticker": "PLTR",
-    "Company_Name": "PALANTIR TECHNOLOGIES INC",
-    "Action": "Buy",
-    "Shares_Change": 1624.0,
-    "Weight_Change": 0.03
-  },
-  {
-    "Date": "2026-12-30",
-    "ETF_Ticker": "JEPI",
-    "Stock_Ticker": "TT",
-    "Company_Name": "TRANE TECHNOLOGIES PLC",
-    "Action": "Buy",
-    "Shares_Change": 1624.0,
-    "Weight_Change": 0.01
-  },
-  {
-    "Date": "2026-12-30",
+    "Date": "2026-12-31",
     "ETF_Ticker": "JEPI",
     "Stock_Ticker": "EW",
     "Company_Name": "EDWARDS LIFESCIENCES CORP",
     "Action": "Buy",
-    "Shares_Change": 1595.0,
-    "Weight_Change": 0.0
-  },
-  {
-    "Date": "2026-12-30",
-    "ETF_Ticker": "JEPI",
-    "Stock_Ticker": "TMUS",
-    "Company_Name": "T-MOBILE US INC COMMON",
-    "Action": "Buy",
-    "Shares_Change": 1595.0,
-    "Weight_Change": -0.01
-  },
-  {
-    "Date": "2026-12-30",
-    "ETF_Ticker": "JEPI",
-    "Stock_Ticker": "MO",
-    "Company_Name": "ALTRIA GROUP INC COMMON",
-    "Action": "Buy",
-    "Shares_Change": 1537.0,
-    "Weight_Change": 0.0
-  },
-  {
-    "Date": "2026-12-30",
-    "ETF_Ticker": "JEPI",
-    "Stock_Ticker": "MSFT",
-    "Company_Name": "MICROSOFT CORP COMMON",
-    "Action": "Buy",
-    "Shares_Change": 1537.0,
-    "Weight_Change": 0.03
-  },
-  {
-    "Date": "2026-12-30",
-    "ETF_Ticker": "JEPI",
-    "Stock_Ticker": "TOST",
-    "Company_Name": "TOAST INC COMMON STOCK",
-    "Action": "Buy",
-    "Shares_Change": 1537.0,
-    "Weight_Change": 0.0
-  },
-  {
-    "Date": "2026-12-30",
-    "ETF_Ticker": "JEPI",
-    "Stock_Ticker": "BKR",
-    "Company_Name": "BAKER HUGHES CO COMMON",
-    "Action": "Buy",
-    "Shares_Change": 1479.0,
-    "Weight_Change": 0.0
-  },
-  {
-    "Date": "2026-12-30",
-    "ETF_Ticker": "JEPI",
-    "Stock_Ticker": "ECL",
-    "Company_Name": "ECOLAB INC COMMON STOCK",
-    "Action": "Buy",
-    "Shares_Change": 1450.0,
-    "Weight_Change": 0.0
-  },
-  {
-    "Date": "2026-12-30",
-    "ETF_Ticker": "JEPI",
-    "Stock_Ticker": "HPE",
-    "Company_Name": "HEWLETT PACKARD",
-    "Action": "Buy",
-    "Shares_Change": 1421.0,
-    "Weight_Change": 0.0
-  },
-  {
-    "Date": "2026-12-30",
-    "ETF_Ticker": "JEPI",
-    "Stock_Ticker": "ETN",
-    "Company_Name": "EATON CORP PLC COMMON",
-    "Action": "Buy",
-    "Shares_Change": 1363.0,
-    "Weight_Change": 0.01
-  },
-  {
-    "Date": "2026-12-30",
-    "ETF_Ticker": "JEPI",
-    "Stock_Ticker": "EMR",
-    "Company_Name": "EMERSON ELECTRIC CO",
-    "Action": "Buy",
-    "Shares_Change": 1334.0,
-    "Weight_Change": 0.0
-  },
-  {
-    "Date": "2026-12-30",
-    "ETF_Ticker": "JEPI",
-    "Stock_Ticker": "DOV",
-    "Company_Name": "DOVER CORP COMMON STOCK",
-    "Action": "Buy",
-    "Shares_Change": 1276.0,
-    "Weight_Change": 0.0
-  },
-  {
-    "Date": "2026-12-30",
-    "ETF_Ticker": "JEPI",
-    "Stock_Ticker": "MA",
-    "Company_Name": "MASTERCARD INC COMMON",
-    "Action": "Buy",
-    "Shares_Change": 1276.0,
-    "Weight_Change": 0.01
-  },
-  {
-    "Date": "2026-12-30",
-    "ETF_Ticker": "JEPI",
-    "Stock_Ticker": "YUM",
-    "Company_Name": "YUM BRANDS INC COMMON",
-    "Action": "Buy",
-    "Shares_Change": 1276.0,
-    "Weight_Change": 0.01
-  },
-  {
-    "Date": "2026-12-30",
-    "ETF_Ticker": "JEPI",
-    "Stock_Ticker": "DASH",
-    "Company_Name": "DOORDASH INC COMMON STOCK",
-    "Action": "Buy",
-    "Shares_Change": 1160.0,
-    "Weight_Change": 0.0
-  },
-  {
-    "Date": "2026-12-30",
-    "ETF_Ticker": "JEPI",
-    "Stock_Ticker": "META",
-    "Company_Name": "META PLATFORMS INC COMMON",
-    "Action": "Buy",
-    "Shares_Change": 1160.0,
-    "Weight_Change": -0.03
-  },
-  {
-    "Date": "2026-12-30",
-    "ETF_Ticker": "JEPI",
-    "Stock_Ticker": "SCHW",
-    "Company_Name": "CHARLES SCHWAB CORP/THE",
-    "Action": "Buy",
-    "Shares_Change": 1160.0,
-    "Weight_Change": 0.0
-  },
-  {
-    "Date": "2026-12-30",
-    "ETF_Ticker": "JEPI",
-    "Stock_Ticker": "AJG",
-    "Company_Name": "ARTHUR J GALLAGHER & CO",
-    "Action": "Buy",
-    "Shares_Change": 1131.0,
-    "Weight_Change": 0.0
-  },
-  {
-    "Date": "2026-12-30",
-    "ETF_Ticker": "JEPI",
-    "Stock_Ticker": "XOM",
-    "Company_Name": "EXXONMOBIL HOLDINGS CORP",
-    "Action": "Buy",
-    "Shares_Change": 1102.0,
-    "Weight_Change": 0.0
-  },
-  {
-    "Date": "2026-12-30",
-    "ETF_Ticker": "JEPI",
-    "Stock_Ticker": "AFRM",
-    "Company_Name": "AFFIRM HOLDINGS INC",
-    "Action": "Buy",
-    "Shares_Change": 1073.0,
-    "Weight_Change": 0.0
-  },
-  {
-    "Date": "2026-12-30",
-    "ETF_Ticker": "JEPI",
-    "Stock_Ticker": "PG",
-    "Company_Name": "THE PROCTER & GAMBLE",
-    "Action": "Buy",
-    "Shares_Change": 986.0,
-    "Weight_Change": 0.0
-  },
-  {
-    "Date": "2026-12-30",
-    "ETF_Ticker": "JEPI",
-    "Stock_Ticker": "AON",
-    "Company_Name": "AON PLC COMMON STOCK USD",
-    "Action": "Buy",
-    "Shares_Change": 957.0,
-    "Weight_Change": -0.01
-  },
-  {
-    "Date": "2026-12-30",
-    "ETF_Ticker": "JEPI",
-    "Stock_Ticker": "CTSH",
-    "Company_Name": "COGNIZANT TECHNOLOGY",
-    "Action": "Buy",
-    "Shares_Change": 957.0,
-    "Weight_Change": 0.0
-  },
-  {
-    "Date": "2026-12-30",
-    "ETF_Ticker": "JEPI",
-    "Stock_Ticker": "KR",
-    "Company_Name": "THE KROGER CO.",
-    "Action": "Buy",
-    "Shares_Change": 957.0,
-    "Weight_Change": 0.0
-  },
-  {
-    "Date": "2026-12-30",
-    "ETF_Ticker": "JEPI",
-    "Stock_Ticker": "ABT",
-    "Company_Name": "ABBOTT LABORATORIES",
-    "Action": "Buy",
-    "Shares_Change": 870.0,
-    "Weight_Change": 0.01
-  },
-  {
-    "Date": "2026-12-30",
-    "ETF_Ticker": "JEPI",
-    "Stock_Ticker": "AMD",
-    "Company_Name": "ADVANCED MICRO DEVICES",
-    "Action": "Buy",
-    "Shares_Change": 841.0,
-    "Weight_Change": 0.0
-  },
-  {
-    "Date": "2026-12-30",
-    "ETF_Ticker": "JEPI",
-    "Stock_Ticker": "CVS",
-    "Company_Name": "CVS HEALTH CORP COMMON",
-    "Action": "Buy",
-    "Shares_Change": 812.0,
-    "Weight_Change": 0.0
-  },
-  {
-    "Date": "2026-12-30",
-    "ETF_Ticker": "JEPI",
-    "Stock_Ticker": "FTNT",
-    "Company_Name": "FORTINET INC COMMON STOCK",
-    "Action": "Buy",
-    "Shares_Change": 812.0,
-    "Weight_Change": 0.01
-  },
-  {
-    "Date": "2026-12-30",
-    "ETF_Ticker": "JEPI",
-    "Stock_Ticker": "ACN",
-    "Company_Name": "ACCENTURE PLC COMMON",
-    "Action": "Buy",
-    "Shares_Change": 783.0,
-    "Weight_Change": 0.01
-  },
-  {
-    "Date": "2026-12-30",
-    "ETF_Ticker": "JEPI",
-    "Stock_Ticker": "CPAY",
-    "Company_Name": "CORPAY INC",
-    "Action": "Buy",
-    "Shares_Change": 754.0,
-    "Weight_Change": 0.0
-  },
-  {
-    "Date": "2026-12-30",
-    "ETF_Ticker": "JEPI",
-    "Stock_Ticker": "MRK",
-    "Company_Name": "MERCK & CO INC COMMON",
-    "Action": "Buy",
-    "Shares_Change": 754.0,
-    "Weight_Change": 0.0
-  },
-  {
-    "Date": "2026-12-30",
-    "ETF_Ticker": "JEPI",
-    "Stock_Ticker": "UNH",
-    "Company_Name": "UNITEDHEALTH GROUP INC",
-    "Action": "Buy",
-    "Shares_Change": 725.0,
-    "Weight_Change": 0.0
-  },
-  {
-    "Date": "2026-12-30",
-    "ETF_Ticker": "JEPI",
-    "Stock_Ticker": "COST",
-    "Company_Name": "COSTCO WHOLESALE CORP",
-    "Action": "Buy",
-    "Shares_Change": 696.0,
+    "Shares_Change": 76925.0,
     "Weight_Change": 0.02
   },
   {
-    "Date": "2026-12-30",
-    "ETF_Ticker": "JEPI",
-    "Stock_Ticker": "TXN",
-    "Company_Name": "TEXAS INSTRUMENTS INC",
-    "Action": "Buy",
-    "Shares_Change": 696.0,
-    "Weight_Change": 0.0
-  },
-  {
-    "Date": "2026-12-30",
-    "ETF_Ticker": "JEPI",
-    "Stock_Ticker": "AWK",
-    "Company_Name": "AMERICAN WATER WORKS CO",
-    "Action": "Buy",
-    "Shares_Change": 638.0,
-    "Weight_Change": 0.0
-  },
-  {
-    "Date": "2026-12-30",
-    "ETF_Ticker": "JEPI",
-    "Stock_Ticker": "BURL",
-    "Company_Name": "BURLINGTON STORES INC",
-    "Action": "Buy",
-    "Shares_Change": 580.0,
-    "Weight_Change": 0.0
-  },
-  {
-    "Date": "2026-12-30",
-    "ETF_Ticker": "JEPI",
-    "Stock_Ticker": "FDX",
-    "Company_Name": "FEDEX CORP COMMON STOCK",
-    "Action": "Buy",
-    "Shares_Change": 580.0,
-    "Weight_Change": 0.0
-  },
-  {
-    "Date": "2026-12-30",
-    "ETF_Ticker": "JEPI",
-    "Stock_Ticker": "SYK",
-    "Company_Name": "STRYKER CORP COMMON STOCK",
-    "Action": "Buy",
-    "Shares_Change": 580.0,
-    "Weight_Change": 0.0
-  },
-  {
-    "Date": "2026-12-30",
-    "ETF_Ticker": "JEPI",
-    "Stock_Ticker": "VRTX",
-    "Company_Name": "VERTEX PHARMACEUTICALS",
-    "Action": "Buy",
-    "Shares_Change": 580.0,
-    "Weight_Change": 0.0
-  },
-  {
-    "Date": "2026-12-30",
-    "ETF_Ticker": "JEPI",
-    "Stock_Ticker": "CB",
-    "Company_Name": "CHUBB LTD COMMON STOCK",
-    "Action": "Buy",
-    "Shares_Change": 551.0,
-    "Weight_Change": 0.01
-  },
-  {
-    "Date": "2026-12-30",
-    "ETF_Ticker": "JEPI",
-    "Stock_Ticker": "MCD",
-    "Company_Name": "MCDONALD'S CORP COMMON",
-    "Action": "Buy",
-    "Shares_Change": 551.0,
-    "Weight_Change": 0.0
-  },
-  {
-    "Date": "2026-12-30",
-    "ETF_Ticker": "JEPI",
-    "Stock_Ticker": "SPGI",
-    "Company_Name": "S&P GLOBAL INC COMMON",
-    "Action": "Buy",
-    "Shares_Change": 551.0,
-    "Weight_Change": 0.01
-  },
-  {
-    "Date": "2026-12-30",
-    "ETF_Ticker": "JEPI",
-    "Stock_Ticker": "AMT",
-    "Company_Name": "AMERICAN TOWER CORP REIT",
-    "Action": "Buy",
-    "Shares_Change": 522.0,
-    "Weight_Change": 0.0
-  },
-  {
-    "Date": "2026-12-30",
-    "ETF_Ticker": "JEPI",
-    "Stock_Ticker": "CMI",
-    "Company_Name": "CUMMINS INC COMMON STOCK",
-    "Action": "Buy",
-    "Shares_Change": 522.0,
-    "Weight_Change": -0.01
-  },
-  {
-    "Date": "2026-12-30",
-    "ETF_Ticker": "JEPI",
-    "Stock_Ticker": "LDOS",
-    "Company_Name": "LEIDOS HOLDINGS INC",
-    "Action": "Buy",
-    "Shares_Change": 522.0,
-    "Weight_Change": 0.01
-  },
-  {
-    "Date": "2026-12-30",
-    "ETF_Ticker": "JEPI",
-    "Stock_Ticker": "BKNG",
-    "Company_Name": "BOOKING HOLDINGS INC",
-    "Action": "Buy",
-    "Shares_Change": 493.0,
-    "Weight_Change": 0.0
-  },
-  {
-    "Date": "2026-12-30",
-    "ETF_Ticker": "JEPI",
-    "Stock_Ticker": "TJX",
-    "Company_Name": "TJX COS INC/THE COMMON",
-    "Action": "Buy",
-    "Shares_Change": 493.0,
-    "Weight_Change": 0.0
-  },
-  {
-    "Date": "2026-12-30",
-    "ETF_Ticker": "JEPI",
-    "Stock_Ticker": "ISRG",
-    "Company_Name": "INTUITIVE SURGICAL INC",
-    "Action": "Buy",
-    "Shares_Change": 464.0,
-    "Weight_Change": 0.0
-  },
-  {
-    "Date": "2026-12-30",
-    "ETF_Ticker": "JEPI",
-    "Stock_Ticker": "MU",
-    "Company_Name": "MICRON TECHNOLOGY INC",
-    "Action": "Buy",
-    "Shares_Change": 435.0,
-    "Weight_Change": 0.0
-  },
-  {
-    "Date": "2026-12-30",
-    "ETF_Ticker": "JEPI",
-    "Stock_Ticker": "REGN",
-    "Company_Name": "REGENERON PHARMACEUTICALS",
-    "Action": "Buy",
-    "Shares_Change": 435.0,
-    "Weight_Change": 0.01
-  },
-  {
-    "Date": "2026-12-30",
-    "ETF_Ticker": "JEPI",
-    "Stock_Ticker": "TSLA",
-    "Company_Name": "TESLA INC COMMON STOCK",
-    "Action": "Buy",
-    "Shares_Change": 435.0,
-    "Weight_Change": 0.01
-  },
-  {
-    "Date": "2026-12-30",
-    "ETF_Ticker": "JEPI",
-    "Stock_Ticker": "UPS",
-    "Company_Name": "UNITED PARCEL SERVICE INC",
-    "Action": "Buy",
-    "Shares_Change": 435.0,
-    "Weight_Change": 0.0
-  },
-  {
-    "Date": "2026-12-30",
-    "ETF_Ticker": "JEPI",
-    "Stock_Ticker": "BX",
-    "Company_Name": "BLACKSTONE GROUP INC/THE",
-    "Action": "Buy",
-    "Shares_Change": 406.0,
-    "Weight_Change": 0.0
-  },
-  {
-    "Date": "2026-12-30",
-    "ETF_Ticker": "JEPI",
-    "Stock_Ticker": "GD",
-    "Company_Name": "GENERAL DYNAMICS CORP",
-    "Action": "Buy",
-    "Shares_Change": 406.0,
-    "Weight_Change": 0.0
-  },
-  {
-    "Date": "2026-12-30",
-    "ETF_Ticker": "JEPI",
-    "Stock_Ticker": "EQIX",
-    "Company_Name": "EQUINIX INC REIT USD",
-    "Action": "Buy",
-    "Shares_Change": 377.0,
-    "Weight_Change": 0.01
-  },
-  {
-    "Date": "2026-12-30",
-    "ETF_Ticker": "JEPI",
-    "Stock_Ticker": "ADSK",
-    "Company_Name": "AUTODESK INC COMMON STOCK",
-    "Action": "Buy",
-    "Shares_Change": 348.0,
-    "Weight_Change": 0.0
-  },
-  {
-    "Date": "2026-12-30",
-    "ETF_Ticker": "JEPI",
-    "Stock_Ticker": "AMAT",
-    "Company_Name": "APPLIED MATERIALS INC",
-    "Action": "Buy",
-    "Shares_Change": 348.0,
-    "Weight_Change": 0.0
-  },
-  {
-    "Date": "2026-12-30",
-    "ETF_Ticker": "JEPI",
-    "Stock_Ticker": "ANET",
-    "Company_Name": "ARISTA NETWORKS INC",
-    "Action": "Buy",
-    "Shares_Change": 348.0,
-    "Weight_Change": 0.01
-  },
-  {
-    "Date": "2026-12-30",
-    "ETF_Ticker": "JEPI",
-    "Stock_Ticker": "CME",
-    "Company_Name": "CME GROUP INC COMMON",
-    "Action": "Buy",
-    "Shares_Change": 348.0,
-    "Weight_Change": 0.0
-  },
-  {
-    "Date": "2026-12-30",
-    "ETF_Ticker": "JEPI",
-    "Stock_Ticker": "LLY",
-    "Company_Name": "ELI LILLY AND COMPANY",
-    "Action": "Buy",
-    "Shares_Change": 348.0,
-    "Weight_Change": 0.01
-  },
-  {
-    "Date": "2026-12-30",
-    "ETF_Ticker": "JEPI",
-    "Stock_Ticker": "ORLY",
-    "Company_Name": "O'REILLY AUTOMOTIVE INC",
-    "Action": "Buy",
-    "Shares_Change": 348.0,
-    "Weight_Change": 0.0
-  },
-  {
-    "Date": "2026-12-30",
-    "ETF_Ticker": "JEPI",
-    "Stock_Ticker": "HUM",
-    "Company_Name": "HUMANA INC COMMON STOCK",
-    "Action": "Buy",
-    "Shares_Change": 319.0,
-    "Weight_Change": 0.01
-  },
-  {
-    "Date": "2026-12-30",
-    "ETF_Ticker": "JEPI",
-    "Stock_Ticker": "CRWD",
-    "Company_Name": "CROWDSTRIKE HOLDINGS INC",
-    "Action": "Buy",
-    "Shares_Change": 290.0,
-    "Weight_Change": 0.01
-  },
-  {
-    "Date": "2026-12-30",
-    "ETF_Ticker": "JEPI",
-    "Stock_Ticker": "STX",
-    "Company_Name": "SEAGATE TECHNOLOGY",
-    "Action": "Buy",
-    "Shares_Change": 290.0,
-    "Weight_Change": 0.0
-  },
-  {
-    "Date": "2026-12-30",
-    "ETF_Ticker": "JEPI",
-    "Stock_Ticker": "TMO",
-    "Company_Name": "THERMO FISHER SCIENTIFIC",
-    "Action": "Buy",
-    "Shares_Change": 290.0,
-    "Weight_Change": 0.0
-  },
-  {
-    "Date": "2026-12-30",
-    "ETF_Ticker": "JEPI",
-    "Stock_Ticker": "DE",
-    "Company_Name": "DEERE & CO COMMON STOCK",
-    "Action": "Buy",
-    "Shares_Change": 261.0,
-    "Weight_Change": 0.0
-  },
-  {
-    "Date": "2026-12-30",
-    "ETF_Ticker": "JEPI",
-    "Stock_Ticker": "NXPI",
-    "Company_Name": "NXP SEMICONDUCTORS NV",
-    "Action": "Buy",
-    "Shares_Change": 261.0,
-    "Weight_Change": 0.0
-  },
-  {
-    "Date": "2026-12-30",
-    "ETF_Ticker": "JEPI",
-    "Stock_Ticker": "VMC",
-    "Company_Name": "VULCAN MATERIALS CO",
-    "Action": "Buy",
-    "Shares_Change": 261.0,
-    "Weight_Change": 0.0
-  },
-  {
-    "Date": "2026-12-30",
+    "Date": "2026-12-31",
     "ETF_Ticker": "JEPI",
     "Stock_Ticker": "DDOG",
     "Company_Name": "DATADOG INC COMMON STOCK",
     "Action": "Buy",
-    "Shares_Change": 232.0,
+    "Shares_Change": 67164.0,
+    "Weight_Change": 0.03
+  },
+  {
+    "Date": "2026-12-31",
+    "ETF_Ticker": "JEPI",
+    "Stock_Ticker": "KR",
+    "Company_Name": "THE KROGER CO.",
+    "Action": "Buy",
+    "Shares_Change": 51378.0,
     "Weight_Change": 0.01
   },
   {
-    "Date": "2026-12-30",
-    "ETF_Ticker": "JEPI",
-    "Stock_Ticker": "AXP",
-    "Company_Name": "AMERICAN EXPRESS CO",
-    "Action": "Buy",
-    "Shares_Change": 203.0,
-    "Weight_Change": 0.0
-  },
-  {
-    "Date": "2026-12-30",
-    "ETF_Ticker": "JEPI",
-    "Stock_Ticker": "BDX",
-    "Company_Name": "BECTON DICKINSON & CO",
-    "Action": "Buy",
-    "Shares_Change": 174.0,
-    "Weight_Change": 0.0
-  },
-  {
-    "Date": "2026-12-30",
-    "ETF_Ticker": "JEPI",
-    "Stock_Ticker": "BRK.B",
-    "Company_Name": "BERKSHIRE HATHAWAY INC",
-    "Action": "Buy",
-    "Shares_Change": 174.0,
-    "Weight_Change": 0.0
-  },
-  {
-    "Date": "2026-12-30",
-    "ETF_Ticker": "JEPI",
-    "Stock_Ticker": "ICE",
-    "Company_Name": "INTERCONTINENTAL EXCHANGE",
-    "Action": "Buy",
-    "Shares_Change": 174.0,
-    "Weight_Change": 0.0
-  },
-  {
-    "Date": "2026-12-30",
+    "Date": "2026-12-31",
     "ETF_Ticker": "JEPI",
     "Stock_Ticker": "AZO",
     "Company_Name": "AUTOZONE INC COMMON STOCK",
-    "Action": "Buy",
-    "Shares_Change": 58.0,
+    "Action": "Sell",
+    "Shares_Change": -40.0,
     "Weight_Change": 0.0
   },
   {
-    "Date": "2026-12-30",
+    "Date": "2026-12-31",
     "ETF_Ticker": "JEPI",
     "Stock_Ticker": "KEYS",
     "Company_Name": "KEYSIGHT TECHNOLOGIES INC",
-    "Action": "Buy",
-    "Shares_Change": 58.0,
+    "Action": "Sell",
+    "Shares_Change": -40.0,
+    "Weight_Change": 0.0
+  },
+  {
+    "Date": "2026-12-31",
+    "ETF_Ticker": "JEPI",
+    "Stock_Ticker": "BDX",
+    "Company_Name": "BECTON DICKINSON & CO",
+    "Action": "Sell",
+    "Shares_Change": -120.0,
+    "Weight_Change": 0.0
+  },
+  {
+    "Date": "2026-12-31",
+    "ETF_Ticker": "JEPI",
+    "Stock_Ticker": "BRK.B",
+    "Company_Name": "BERKSHIRE HATHAWAY INC",
+    "Action": "Sell",
+    "Shares_Change": -120.0,
+    "Weight_Change": 0.0
+  },
+  {
+    "Date": "2026-12-31",
+    "ETF_Ticker": "JEPI",
+    "Stock_Ticker": "ICE",
+    "Company_Name": "INTERCONTINENTAL EXCHANGE",
+    "Action": "Sell",
+    "Shares_Change": -120.0,
+    "Weight_Change": 0.0
+  },
+  {
+    "Date": "2026-12-31",
+    "ETF_Ticker": "JEPI",
+    "Stock_Ticker": "AXP",
+    "Company_Name": "AMERICAN EXPRESS CO",
+    "Action": "Sell",
+    "Shares_Change": -140.0,
+    "Weight_Change": 0.0
+  },
+  {
+    "Date": "2026-12-31",
+    "ETF_Ticker": "JEPI",
+    "Stock_Ticker": "DE",
+    "Company_Name": "DEERE & CO COMMON STOCK",
+    "Action": "Sell",
+    "Shares_Change": -180.0,
+    "Weight_Change": -0.01
+  },
+  {
+    "Date": "2026-12-31",
+    "ETF_Ticker": "JEPI",
+    "Stock_Ticker": "NXPI",
+    "Company_Name": "NXP SEMICONDUCTORS NV",
+    "Action": "Sell",
+    "Shares_Change": -180.0,
+    "Weight_Change": 0.0
+  },
+  {
+    "Date": "2026-12-31",
+    "ETF_Ticker": "JEPI",
+    "Stock_Ticker": "VMC",
+    "Company_Name": "VULCAN MATERIALS CO",
+    "Action": "Sell",
+    "Shares_Change": -180.0,
+    "Weight_Change": 0.0
+  },
+  {
+    "Date": "2026-12-31",
+    "ETF_Ticker": "JEPI",
+    "Stock_Ticker": "CRWD",
+    "Company_Name": "CROWDSTRIKE HOLDINGS INC",
+    "Action": "Sell",
+    "Shares_Change": -200.0,
+    "Weight_Change": 0.0
+  },
+  {
+    "Date": "2026-12-31",
+    "ETF_Ticker": "JEPI",
+    "Stock_Ticker": "STX",
+    "Company_Name": "SEAGATE TECHNOLOGY",
+    "Action": "Sell",
+    "Shares_Change": -200.0,
+    "Weight_Change": 0.0
+  },
+  {
+    "Date": "2026-12-31",
+    "ETF_Ticker": "JEPI",
+    "Stock_Ticker": "TMO",
+    "Company_Name": "THERMO FISHER SCIENTIFIC",
+    "Action": "Sell",
+    "Shares_Change": -200.0,
+    "Weight_Change": 0.0
+  },
+  {
+    "Date": "2026-12-31",
+    "ETF_Ticker": "JEPI",
+    "Stock_Ticker": "HUM",
+    "Company_Name": "HUMANA INC COMMON STOCK",
+    "Action": "Sell",
+    "Shares_Change": -220.0,
+    "Weight_Change": -0.01
+  },
+  {
+    "Date": "2026-12-31",
+    "ETF_Ticker": "JEPI",
+    "Stock_Ticker": "ADSK",
+    "Company_Name": "AUTODESK INC COMMON STOCK",
+    "Action": "Sell",
+    "Shares_Change": -240.0,
+    "Weight_Change": 0.0
+  },
+  {
+    "Date": "2026-12-31",
+    "ETF_Ticker": "JEPI",
+    "Stock_Ticker": "AMAT",
+    "Company_Name": "APPLIED MATERIALS INC",
+    "Action": "Sell",
+    "Shares_Change": -240.0,
+    "Weight_Change": -0.01
+  },
+  {
+    "Date": "2026-12-31",
+    "ETF_Ticker": "JEPI",
+    "Stock_Ticker": "ANET",
+    "Company_Name": "ARISTA NETWORKS INC",
+    "Action": "Sell",
+    "Shares_Change": -240.0,
+    "Weight_Change": -0.01
+  },
+  {
+    "Date": "2026-12-31",
+    "ETF_Ticker": "JEPI",
+    "Stock_Ticker": "CME",
+    "Company_Name": "CME GROUP INC COMMON",
+    "Action": "Sell",
+    "Shares_Change": -240.0,
+    "Weight_Change": 0.0
+  },
+  {
+    "Date": "2026-12-31",
+    "ETF_Ticker": "JEPI",
+    "Stock_Ticker": "LLY",
+    "Company_Name": "ELI LILLY AND COMPANY",
+    "Action": "Sell",
+    "Shares_Change": -240.0,
+    "Weight_Change": -0.01
+  },
+  {
+    "Date": "2026-12-31",
+    "ETF_Ticker": "JEPI",
+    "Stock_Ticker": "ORLY",
+    "Company_Name": "O'REILLY AUTOMOTIVE INC",
+    "Action": "Sell",
+    "Shares_Change": -240.0,
+    "Weight_Change": 0.0
+  },
+  {
+    "Date": "2026-12-31",
+    "ETF_Ticker": "JEPI",
+    "Stock_Ticker": "EQIX",
+    "Company_Name": "EQUINIX INC REIT USD",
+    "Action": "Sell",
+    "Shares_Change": -260.0,
+    "Weight_Change": -0.02
+  },
+  {
+    "Date": "2026-12-31",
+    "ETF_Ticker": "JEPI",
+    "Stock_Ticker": "BX",
+    "Company_Name": "BLACKSTONE GROUP INC/THE",
+    "Action": "Sell",
+    "Shares_Change": -280.0,
+    "Weight_Change": -0.01
+  },
+  {
+    "Date": "2026-12-31",
+    "ETF_Ticker": "JEPI",
+    "Stock_Ticker": "GD",
+    "Company_Name": "GENERAL DYNAMICS CORP",
+    "Action": "Sell",
+    "Shares_Change": -280.0,
+    "Weight_Change": 0.0
+  },
+  {
+    "Date": "2026-12-31",
+    "ETF_Ticker": "JEPI",
+    "Stock_Ticker": "MU",
+    "Company_Name": "MICRON TECHNOLOGY INC",
+    "Action": "Sell",
+    "Shares_Change": -300.0,
+    "Weight_Change": -0.02
+  },
+  {
+    "Date": "2026-12-31",
+    "ETF_Ticker": "JEPI",
+    "Stock_Ticker": "REGN",
+    "Company_Name": "REGENERON PHARMACEUTICALS",
+    "Action": "Sell",
+    "Shares_Change": -300.0,
+    "Weight_Change": -0.01
+  },
+  {
+    "Date": "2026-12-31",
+    "ETF_Ticker": "JEPI",
+    "Stock_Ticker": "TSLA",
+    "Company_Name": "TESLA INC COMMON STOCK",
+    "Action": "Sell",
+    "Shares_Change": -300.0,
+    "Weight_Change": 0.0
+  },
+  {
+    "Date": "2026-12-31",
+    "ETF_Ticker": "JEPI",
+    "Stock_Ticker": "UPS",
+    "Company_Name": "UNITED PARCEL SERVICE INC",
+    "Action": "Sell",
+    "Shares_Change": -300.0,
+    "Weight_Change": 0.0
+  },
+  {
+    "Date": "2026-12-31",
+    "ETF_Ticker": "JEPI",
+    "Stock_Ticker": "ISRG",
+    "Company_Name": "INTUITIVE SURGICAL INC",
+    "Action": "Sell",
+    "Shares_Change": -320.0,
+    "Weight_Change": 0.0
+  },
+  {
+    "Date": "2026-12-31",
+    "ETF_Ticker": "JEPI",
+    "Stock_Ticker": "BKNG",
+    "Company_Name": "BOOKING HOLDINGS INC",
+    "Action": "Sell",
+    "Shares_Change": -340.0,
+    "Weight_Change": -0.01
+  },
+  {
+    "Date": "2026-12-31",
+    "ETF_Ticker": "JEPI",
+    "Stock_Ticker": "AMT",
+    "Company_Name": "AMERICAN TOWER CORP REIT",
+    "Action": "Sell",
+    "Shares_Change": -360.0,
+    "Weight_Change": 0.0
+  },
+  {
+    "Date": "2026-12-31",
+    "ETF_Ticker": "JEPI",
+    "Stock_Ticker": "CMI",
+    "Company_Name": "CUMMINS INC COMMON STOCK",
+    "Action": "Sell",
+    "Shares_Change": -360.0,
+    "Weight_Change": 0.0
+  },
+  {
+    "Date": "2026-12-31",
+    "ETF_Ticker": "JEPI",
+    "Stock_Ticker": "LDOS",
+    "Company_Name": "LEIDOS HOLDINGS INC",
+    "Action": "Sell",
+    "Shares_Change": -360.0,
+    "Weight_Change": -0.01
+  },
+  {
+    "Date": "2026-12-31",
+    "ETF_Ticker": "JEPI",
+    "Stock_Ticker": "CB",
+    "Company_Name": "CHUBB LTD COMMON STOCK",
+    "Action": "Sell",
+    "Shares_Change": -380.0,
+    "Weight_Change": 0.0
+  },
+  {
+    "Date": "2026-12-31",
+    "ETF_Ticker": "JEPI",
+    "Stock_Ticker": "MCD",
+    "Company_Name": "MCDONALD'S CORP COMMON",
+    "Action": "Sell",
+    "Shares_Change": -380.0,
+    "Weight_Change": 0.0
+  },
+  {
+    "Date": "2026-12-31",
+    "ETF_Ticker": "JEPI",
+    "Stock_Ticker": "SPGI",
+    "Company_Name": "S&P GLOBAL INC COMMON",
+    "Action": "Sell",
+    "Shares_Change": -380.0,
+    "Weight_Change": 0.0
+  },
+  {
+    "Date": "2026-12-31",
+    "ETF_Ticker": "JEPI",
+    "Stock_Ticker": "BURL",
+    "Company_Name": "BURLINGTON STORES INC",
+    "Action": "Sell",
+    "Shares_Change": -400.0,
+    "Weight_Change": -0.01
+  },
+  {
+    "Date": "2026-12-31",
+    "ETF_Ticker": "JEPI",
+    "Stock_Ticker": "FDX",
+    "Company_Name": "FEDEX CORP COMMON STOCK",
+    "Action": "Sell",
+    "Shares_Change": -400.0,
+    "Weight_Change": -0.01
+  },
+  {
+    "Date": "2026-12-31",
+    "ETF_Ticker": "JEPI",
+    "Stock_Ticker": "SYK",
+    "Company_Name": "STRYKER CORP COMMON STOCK",
+    "Action": "Sell",
+    "Shares_Change": -400.0,
+    "Weight_Change": 0.0
+  },
+  {
+    "Date": "2026-12-31",
+    "ETF_Ticker": "JEPI",
+    "Stock_Ticker": "VRTX",
+    "Company_Name": "VERTEX PHARMACEUTICALS",
+    "Action": "Sell",
+    "Shares_Change": -400.0,
+    "Weight_Change": 0.0
+  },
+  {
+    "Date": "2026-12-31",
+    "ETF_Ticker": "JEPI",
+    "Stock_Ticker": "AWK",
+    "Company_Name": "AMERICAN WATER WORKS CO",
+    "Action": "Sell",
+    "Shares_Change": -440.0,
+    "Weight_Change": 0.0
+  },
+  {
+    "Date": "2026-12-31",
+    "ETF_Ticker": "JEPI",
+    "Stock_Ticker": "COST",
+    "Company_Name": "COSTCO WHOLESALE CORP",
+    "Action": "Sell",
+    "Shares_Change": -480.0,
+    "Weight_Change": 0.0
+  },
+  {
+    "Date": "2026-12-31",
+    "ETF_Ticker": "JEPI",
+    "Stock_Ticker": "TXN",
+    "Company_Name": "TEXAS INSTRUMENTS INC",
+    "Action": "Sell",
+    "Shares_Change": -480.0,
+    "Weight_Change": -0.01
+  },
+  {
+    "Date": "2026-12-31",
+    "ETF_Ticker": "JEPI",
+    "Stock_Ticker": "UNH",
+    "Company_Name": "UNITEDHEALTH GROUP INC",
+    "Action": "Sell",
+    "Shares_Change": -500.0,
+    "Weight_Change": 0.0
+  },
+  {
+    "Date": "2026-12-31",
+    "ETF_Ticker": "JEPI",
+    "Stock_Ticker": "CPAY",
+    "Company_Name": "CORPAY INC",
+    "Action": "Sell",
+    "Shares_Change": -520.0,
+    "Weight_Change": 0.0
+  },
+  {
+    "Date": "2026-12-31",
+    "ETF_Ticker": "JEPI",
+    "Stock_Ticker": "MRK",
+    "Company_Name": "MERCK & CO INC COMMON",
+    "Action": "Sell",
+    "Shares_Change": -520.0,
+    "Weight_Change": 0.0
+  },
+  {
+    "Date": "2026-12-31",
+    "ETF_Ticker": "JEPI",
+    "Stock_Ticker": "ACN",
+    "Company_Name": "ACCENTURE PLC COMMON",
+    "Action": "Sell",
+    "Shares_Change": -540.0,
+    "Weight_Change": 0.0
+  },
+  {
+    "Date": "2026-12-31",
+    "ETF_Ticker": "JEPI",
+    "Stock_Ticker": "CVS",
+    "Company_Name": "CVS HEALTH CORP COMMON",
+    "Action": "Sell",
+    "Shares_Change": -560.0,
+    "Weight_Change": 0.0
+  },
+  {
+    "Date": "2026-12-31",
+    "ETF_Ticker": "JEPI",
+    "Stock_Ticker": "FTNT",
+    "Company_Name": "FORTINET INC COMMON STOCK",
+    "Action": "Sell",
+    "Shares_Change": -560.0,
+    "Weight_Change": 0.0
+  },
+  {
+    "Date": "2026-12-31",
+    "ETF_Ticker": "JEPI",
+    "Stock_Ticker": "AMD",
+    "Company_Name": "ADVANCED MICRO DEVICES",
+    "Action": "Sell",
+    "Shares_Change": -580.0,
+    "Weight_Change": -0.01
+  },
+  {
+    "Date": "2026-12-31",
+    "ETF_Ticker": "JEPI",
+    "Stock_Ticker": "ABT",
+    "Company_Name": "ABBOTT LABORATORIES",
+    "Action": "Sell",
+    "Shares_Change": -600.0,
+    "Weight_Change": 0.0
+  },
+  {
+    "Date": "2026-12-31",
+    "ETF_Ticker": "JEPI",
+    "Stock_Ticker": "AON",
+    "Company_Name": "AON PLC COMMON STOCK USD",
+    "Action": "Sell",
+    "Shares_Change": -660.0,
+    "Weight_Change": 0.0
+  },
+  {
+    "Date": "2026-12-31",
+    "ETF_Ticker": "JEPI",
+    "Stock_Ticker": "CTSH",
+    "Company_Name": "COGNIZANT TECHNOLOGY",
+    "Action": "Sell",
+    "Shares_Change": -660.0,
+    "Weight_Change": 0.0
+  },
+  {
+    "Date": "2026-12-31",
+    "ETF_Ticker": "JEPI",
+    "Stock_Ticker": "PG",
+    "Company_Name": "THE PROCTER & GAMBLE",
+    "Action": "Sell",
+    "Shares_Change": -680.0,
+    "Weight_Change": 0.0
+  },
+  {
+    "Date": "2026-12-31",
+    "ETF_Ticker": "JEPI",
+    "Stock_Ticker": "AFRM",
+    "Company_Name": "AFFIRM HOLDINGS INC",
+    "Action": "Sell",
+    "Shares_Change": -740.0,
+    "Weight_Change": 0.0
+  },
+  {
+    "Date": "2026-12-31",
+    "ETF_Ticker": "JEPI",
+    "Stock_Ticker": "XOM",
+    "Company_Name": "EXXONMOBIL HOLDINGS CORP",
+    "Action": "Sell",
+    "Shares_Change": -760.0,
+    "Weight_Change": 0.01
+  },
+  {
+    "Date": "2026-12-31",
+    "ETF_Ticker": "JEPI",
+    "Stock_Ticker": "AJG",
+    "Company_Name": "ARTHUR J GALLAGHER & CO",
+    "Action": "Sell",
+    "Shares_Change": -780.0,
+    "Weight_Change": -0.01
+  },
+  {
+    "Date": "2026-12-31",
+    "ETF_Ticker": "JEPI",
+    "Stock_Ticker": "DASH",
+    "Company_Name": "DOORDASH INC COMMON STOCK",
+    "Action": "Sell",
+    "Shares_Change": -800.0,
+    "Weight_Change": 0.01
+  },
+  {
+    "Date": "2026-12-31",
+    "ETF_Ticker": "JEPI",
+    "Stock_Ticker": "META",
+    "Company_Name": "META PLATFORMS INC COMMON",
+    "Action": "Sell",
+    "Shares_Change": -800.0,
+    "Weight_Change": 0.0
+  },
+  {
+    "Date": "2026-12-31",
+    "ETF_Ticker": "JEPI",
+    "Stock_Ticker": "SCHW",
+    "Company_Name": "CHARLES SCHWAB CORP/THE",
+    "Action": "Sell",
+    "Shares_Change": -800.0,
+    "Weight_Change": -0.01
+  },
+  {
+    "Date": "2026-12-31",
+    "ETF_Ticker": "JEPI",
+    "Stock_Ticker": "DOV",
+    "Company_Name": "DOVER CORP COMMON STOCK",
+    "Action": "Sell",
+    "Shares_Change": -880.0,
+    "Weight_Change": -0.01
+  },
+  {
+    "Date": "2026-12-31",
+    "ETF_Ticker": "JEPI",
+    "Stock_Ticker": "MA",
+    "Company_Name": "MASTERCARD INC COMMON",
+    "Action": "Sell",
+    "Shares_Change": -880.0,
+    "Weight_Change": -0.04
+  },
+  {
+    "Date": "2026-12-31",
+    "ETF_Ticker": "JEPI",
+    "Stock_Ticker": "YUM",
+    "Company_Name": "YUM BRANDS INC COMMON",
+    "Action": "Sell",
+    "Shares_Change": -880.0,
+    "Weight_Change": -0.01
+  },
+  {
+    "Date": "2026-12-31",
+    "ETF_Ticker": "JEPI",
+    "Stock_Ticker": "EMR",
+    "Company_Name": "EMERSON ELECTRIC CO",
+    "Action": "Sell",
+    "Shares_Change": -920.0,
+    "Weight_Change": -0.01
+  },
+  {
+    "Date": "2026-12-31",
+    "ETF_Ticker": "JEPI",
+    "Stock_Ticker": "ETN",
+    "Company_Name": "EATON CORP PLC COMMON",
+    "Action": "Sell",
+    "Shares_Change": -940.0,
+    "Weight_Change": -0.02
+  },
+  {
+    "Date": "2026-12-31",
+    "ETF_Ticker": "JEPI",
+    "Stock_Ticker": "ECL",
+    "Company_Name": "ECOLAB INC COMMON STOCK",
+    "Action": "Sell",
+    "Shares_Change": -1000.0,
+    "Weight_Change": -0.02
+  },
+  {
+    "Date": "2026-12-31",
+    "ETF_Ticker": "JEPI",
+    "Stock_Ticker": "BKR",
+    "Company_Name": "BAKER HUGHES CO COMMON",
+    "Action": "Sell",
+    "Shares_Change": -1020.0,
+    "Weight_Change": -0.01
+  },
+  {
+    "Date": "2026-12-31",
+    "ETF_Ticker": "JEPI",
+    "Stock_Ticker": "MO",
+    "Company_Name": "ALTRIA GROUP INC COMMON",
+    "Action": "Sell",
+    "Shares_Change": -1060.0,
+    "Weight_Change": 0.0
+  },
+  {
+    "Date": "2026-12-31",
+    "ETF_Ticker": "JEPI",
+    "Stock_Ticker": "MSFT",
+    "Company_Name": "MICROSOFT CORP COMMON",
+    "Action": "Sell",
+    "Shares_Change": -1060.0,
+    "Weight_Change": -0.02
+  },
+  {
+    "Date": "2026-12-31",
+    "ETF_Ticker": "JEPI",
+    "Stock_Ticker": "TOST",
+    "Company_Name": "TOAST INC COMMON STOCK",
+    "Action": "Sell",
+    "Shares_Change": -1060.0,
+    "Weight_Change": 0.0
+  },
+  {
+    "Date": "2026-12-31",
+    "ETF_Ticker": "JEPI",
+    "Stock_Ticker": "TMUS",
+    "Company_Name": "T-MOBILE US INC COMMON",
+    "Action": "Sell",
+    "Shares_Change": -1100.0,
+    "Weight_Change": 0.01
+  },
+  {
+    "Date": "2026-12-31",
+    "ETF_Ticker": "JEPI",
+    "Stock_Ticker": "PLTR",
+    "Company_Name": "PALANTIR TECHNOLOGIES INC",
+    "Action": "Sell",
+    "Shares_Change": -1120.0,
+    "Weight_Change": -0.01
+  },
+  {
+    "Date": "2026-12-31",
+    "ETF_Ticker": "JEPI",
+    "Stock_Ticker": "TT",
+    "Company_Name": "TRANE TECHNOLOGIES PLC",
+    "Action": "Sell",
+    "Shares_Change": -1120.0,
+    "Weight_Change": -0.04
+  },
+  {
+    "Date": "2026-12-31",
+    "ETF_Ticker": "JEPI",
+    "Stock_Ticker": "MDT",
+    "Company_Name": "MEDTRONIC PLC COMMON",
+    "Action": "Sell",
+    "Shares_Change": -1140.0,
+    "Weight_Change": 0.0
+  },
+  {
+    "Date": "2026-12-31",
+    "ETF_Ticker": "JEPI",
+    "Stock_Ticker": "MNST",
+    "Company_Name": "MONSTER BEVERAGE CORP",
+    "Action": "Sell",
+    "Shares_Change": -1160.0,
+    "Weight_Change": 0.0
+  },
+  {
+    "Date": "2026-12-31",
+    "ETF_Ticker": "JEPI",
+    "Stock_Ticker": "CHD",
+    "Company_Name": "CHURCH & DWIGHT CO INC",
+    "Action": "Sell",
+    "Shares_Change": -1200.0,
+    "Weight_Change": 0.0
+  },
+  {
+    "Date": "2026-12-31",
+    "ETF_Ticker": "JEPI",
+    "Stock_Ticker": "V",
+    "Company_Name": "VISA INC COMMON STOCK USD",
+    "Action": "Sell",
+    "Shares_Change": -1220.0,
+    "Weight_Change": -0.04
+  },
+  {
+    "Date": "2026-12-31",
+    "ETF_Ticker": "JEPI",
+    "Stock_Ticker": "PGR",
+    "Company_Name": "PROGRESSIVE CORP/THE",
+    "Action": "Sell",
+    "Shares_Change": -1240.0,
+    "Weight_Change": -0.01
+  },
+  {
+    "Date": "2026-12-31",
+    "ETF_Ticker": "JEPI",
+    "Stock_Ticker": "VRT",
+    "Company_Name": "VERTIV HOLDINGS CO",
+    "Action": "Sell",
+    "Shares_Change": -1300.0,
+    "Weight_Change": -0.02
+  },
+  {
+    "Date": "2026-12-31",
+    "ETF_Ticker": "JEPI",
+    "Stock_Ticker": "APH",
+    "Company_Name": "AMPHENOL CORP COMMON",
+    "Action": "Sell",
+    "Shares_Change": -1400.0,
+    "Weight_Change": -0.01
+  },
+  {
+    "Date": "2026-12-31",
+    "ETF_Ticker": "JEPI",
+    "Stock_Ticker": "ROST",
+    "Company_Name": "ROSS STORES INC COMMON",
+    "Action": "Sell",
+    "Shares_Change": -1460.0,
+    "Weight_Change": -0.01
+  },
+  {
+    "Date": "2026-12-31",
+    "ETF_Ticker": "JEPI",
+    "Stock_Ticker": "AVGO",
+    "Company_Name": "BROADCOM INC COMMON STOCK",
+    "Action": "Sell",
+    "Shares_Change": -1500.0,
+    "Weight_Change": -0.04
+  },
+  {
+    "Date": "2026-12-31",
+    "ETF_Ticker": "JEPI",
+    "Stock_Ticker": "DIS",
+    "Company_Name": "THE WALT DISNEY COMPANY",
+    "Action": "Sell",
+    "Shares_Change": -1540.0,
+    "Weight_Change": -0.01
+  },
+  {
+    "Date": "2026-12-31",
+    "ETF_Ticker": "JEPI",
+    "Stock_Ticker": "AAPL",
+    "Company_Name": "APPLE INC COMMON STOCK",
+    "Action": "Sell",
+    "Shares_Change": -1600.0,
+    "Weight_Change": -0.02
+  },
+  {
+    "Date": "2026-12-31",
+    "ETF_Ticker": "JEPI",
+    "Stock_Ticker": "HWM",
+    "Company_Name": "HOWMET AEROSPACE INC",
+    "Action": "Sell",
+    "Shares_Change": -1660.0,
+    "Weight_Change": -0.03
+  },
+  {
+    "Date": "2026-12-31",
+    "ETF_Ticker": "JEPI",
+    "Stock_Ticker": "ABBV",
+    "Company_Name": "ABBVIE INC COMMON STOCK",
+    "Action": "Sell",
+    "Shares_Change": -1700.0,
+    "Weight_Change": -0.01
+  },
+  {
+    "Date": "2026-12-31",
+    "ETF_Ticker": "JEPI",
+    "Stock_Ticker": "GOOGL",
+    "Company_Name": "ALPHABET INC-CL A -",
+    "Action": "Sell",
+    "Shares_Change": -1700.0,
+    "Weight_Change": -0.01
+  },
+  {
+    "Date": "2026-12-31",
+    "ETF_Ticker": "JEPI",
+    "Stock_Ticker": "JNJ",
+    "Company_Name": "JOHNSON & JOHNSON COMMON",
+    "Action": "Sell",
+    "Shares_Change": -1760.0,
+    "Weight_Change": -0.01
+  },
+  {
+    "Date": "2026-12-31",
+    "ETF_Ticker": "JEPI",
+    "Stock_Ticker": "WMT",
+    "Company_Name": "WALMART INC COMMON STOCK",
+    "Action": "Sell",
+    "Shares_Change": -1760.0,
+    "Weight_Change": 0.0
+  },
+  {
+    "Date": "2026-12-31",
+    "ETF_Ticker": "JEPI",
+    "Stock_Ticker": "RTX",
+    "Company_Name": "RTX CORP",
+    "Action": "Sell",
+    "Shares_Change": -1780.0,
+    "Weight_Change": -0.01
+  },
+  {
+    "Date": "2026-12-31",
+    "ETF_Ticker": "JEPI",
+    "Stock_Ticker": "VTR",
+    "Company_Name": "VENTAS INC REIT USD 0.25",
+    "Action": "Sell",
+    "Shares_Change": -1800.0,
+    "Weight_Change": -0.01
+  },
+  {
+    "Date": "2026-12-31",
+    "ETF_Ticker": "JEPI",
+    "Stock_Ticker": "LRCX",
+    "Company_Name": "LAM RESEARCH CORP COMMON",
+    "Action": "Sell",
+    "Shares_Change": -1860.0,
+    "Weight_Change": -0.03
+  },
+  {
+    "Date": "2026-12-31",
+    "ETF_Ticker": "JEPI",
+    "Stock_Ticker": "LOW",
+    "Company_Name": "LOWE'S COS INC COMMON",
+    "Action": "Sell",
+    "Shares_Change": -1880.0,
+    "Weight_Change": -0.01
+  },
+  {
+    "Date": "2026-12-31",
+    "ETF_Ticker": "JEPI",
+    "Stock_Ticker": "PEP",
+    "Company_Name": "PEPSICO INC COMMON STOCK",
+    "Action": "Sell",
+    "Shares_Change": -1880.0,
+    "Weight_Change": 0.01
+  },
+  {
+    "Date": "2026-12-31",
+    "ETF_Ticker": "JEPI",
+    "Stock_Ticker": "AMZN",
+    "Company_Name": "AMAZON.COM INC COMMON",
+    "Action": "Sell",
+    "Shares_Change": -2060.0,
+    "Weight_Change": -0.01
+  },
+  {
+    "Date": "2026-12-31",
+    "ETF_Ticker": "JEPI",
+    "Stock_Ticker": "C",
+    "Company_Name": "CITIGROUP INC COMMON",
+    "Action": "Sell",
+    "Shares_Change": -2300.0,
+    "Weight_Change": 0.0
+  },
+  {
+    "Date": "2026-12-31",
+    "ETF_Ticker": "JEPI",
+    "Stock_Ticker": "COP",
+    "Company_Name": "CONOCOPHILLIPS COMMON",
+    "Action": "Sell",
+    "Shares_Change": -2300.0,
+    "Weight_Change": 0.01
+  },
+  {
+    "Date": "2026-12-31",
+    "ETF_Ticker": "JEPI",
+    "Stock_Ticker": "BMY",
+    "Company_Name": "BRISTOL-MYERS SQUIBB CO",
+    "Action": "Sell",
+    "Shares_Change": -2400.0,
+    "Weight_Change": 0.0
+  },
+  {
+    "Date": "2026-12-31",
+    "ETF_Ticker": "JEPI",
+    "Stock_Ticker": "KDP",
+    "Company_Name": "KEURIG DR PEPPER INC",
+    "Action": "Sell",
+    "Shares_Change": -2460.0,
+    "Weight_Change": 0.0
+  },
+  {
+    "Date": "2026-12-31",
+    "ETF_Ticker": "JEPI",
+    "Stock_Ticker": "ETR",
+    "Company_Name": "ENTERGY CORP COMMON STOCK",
+    "Action": "Sell",
+    "Shares_Change": -2540.0,
+    "Weight_Change": -0.01
+  },
+  {
+    "Date": "2026-12-31",
+    "ETF_Ticker": "JEPI",
+    "Stock_Ticker": "VZ",
+    "Company_Name": "VERIZON COMMUNICATIONS",
+    "Action": "Sell",
+    "Shares_Change": -2600.0,
+    "Weight_Change": 0.0
+  },
+  {
+    "Date": "2026-12-31",
+    "ETF_Ticker": "JEPI",
+    "Stock_Ticker": "PM",
+    "Company_Name": "PHILIP MORRIS",
+    "Action": "Sell",
+    "Shares_Change": -2640.0,
+    "Weight_Change": 0.0
+  },
+  {
+    "Date": "2026-12-31",
+    "ETF_Ticker": "JEPI",
+    "Stock_Ticker": "MMM",
+    "Company_Name": "3M CO COMMON STOCK USD",
+    "Action": "Sell",
+    "Shares_Change": -2840.0,
+    "Weight_Change": -0.03
+  },
+  {
+    "Date": "2026-12-31",
+    "ETF_Ticker": "JEPI",
+    "Stock_Ticker": "KO",
+    "Company_Name": "THE COCA-COLA COMPANY",
+    "Action": "Sell",
+    "Shares_Change": -3080.0,
+    "Weight_Change": -0.01
+  },
+  {
+    "Date": "2026-12-31",
+    "ETF_Ticker": "JEPI",
+    "Stock_Ticker": "EOG",
+    "Company_Name": "EOG RESOURCES INC COMMON",
+    "Action": "Sell",
+    "Shares_Change": -3160.0,
+    "Weight_Change": 0.0
+  },
+  {
+    "Date": "2026-12-31",
+    "ETF_Ticker": "JEPI",
+    "Stock_Ticker": "SRE",
+    "Company_Name": "SEMPRA COMMON STOCK USD 0",
+    "Action": "Sell",
+    "Shares_Change": -3180.0,
+    "Weight_Change": -0.01
+  },
+  {
+    "Date": "2026-12-31",
+    "ETF_Ticker": "JEPI",
+    "Stock_Ticker": "NVDA",
+    "Company_Name": "NVIDIA CORP COMMON STOCK",
+    "Action": "Sell",
+    "Shares_Change": -3760.0,
+    "Weight_Change": -0.02
+  },
+  {
+    "Date": "2026-12-31",
+    "ETF_Ticker": "JEPI",
+    "Stock_Ticker": "NFLX",
+    "Company_Name": "NETFLIX INC COMMON STOCK",
+    "Action": "Sell",
+    "Shares_Change": -4660.0,
+    "Weight_Change": 0.0
+  },
+  {
+    "Date": "2026-12-31",
+    "ETF_Ticker": "JEPI",
+    "Stock_Ticker": "CMG",
+    "Company_Name": "CHIPOTLE MEXICAN GRILL",
+    "Action": "Sell",
+    "Shares_Change": -6240.0,
+    "Weight_Change": -0.02
+  },
+  {
+    "Date": "2026-12-31",
+    "ETF_Ticker": "JEPI",
+    "Stock_Ticker": "MDLZ",
+    "Company_Name": "MONDELEZ INTERNATIONAL",
+    "Action": "Sell",
+    "Shares_Change": -6500.0,
+    "Weight_Change": 0.0
+  },
+  {
+    "Date": "2026-12-31",
+    "ETF_Ticker": "JEPI",
+    "Stock_Ticker": "T",
+    "Company_Name": "AT&T INC COMMON STOCK USD",
+    "Action": "Sell",
+    "Shares_Change": -8980.0,
+    "Weight_Change": 0.01
+  },
+  {
+    "Date": "2026-12-31",
+    "ETF_Ticker": "JEPI",
+    "Stock_Ticker": "TJX",
+    "Company_Name": "TJX COS INC/THE COMMON",
+    "Action": "Sell",
+    "Shares_Change": -109375.0,
+    "Weight_Change": -0.04
+  },
+  {
+    "Date": "2026-12-31",
+    "ETF_Ticker": "JEPI",
+    "Stock_Ticker": "HPE",
+    "Company_Name": "HEWLETT PACKARD",
+    "Action": "Sell",
+    "Shares_Change": -202766.0,
+    "Weight_Change": -0.02
+  },
+  {
+    "Date": "2026-12-31",
+    "ETF_Ticker": "JEPI",
+    "Stock_Ticker": "NEE",
+    "Company_Name": "NEXTERA ENERGY INC COMMON",
+    "Action": "Sell",
+    "Shares_Change": -242425.0,
+    "Weight_Change": -0.06
+  },
+  {
+    "Date": "2026-12-31",
+    "ETF_Ticker": "JEPI",
+    "Stock_Ticker": "JIMXX",
+    "Company_Name": "JPMORGAN PRIME MONEY",
+    "Action": "Sell",
+    "Shares_Change": -2204047.0,
     "Weight_Change": 0.0
   },
   {
@@ -9936,30 +9927,39 @@
     "Weight_Change": 0.0
   },
   {
-    "Date": "2026-12-31",
-    "ETF_Ticker": "BLOK",
-    "Stock_Ticker": "CRCL",
-    "Company_Name": "Circle Internet Group Inc",
-    "Action": "Buy",
-    "Shares_Change": 95118.0,
-    "Weight_Change": 0.6
-  },
-  {
-    "Date": "2026-12-31",
-    "ETF_Ticker": "BLOK",
-    "Stock_Ticker": "IBM",
-    "Company_Name": "International Business Machines Corp",
-    "Action": "Sell",
-    "Shares_Change": -12781.0,
-    "Weight_Change": -0.46
-  },
-  {
-    "Date": "2026-12-31",
+    "Date": "2027-01-04",
     "ETF_Ticker": "BLOK",
     "Stock_Ticker": "CASH&OTHER",
     "Company_Name": "Cash & Other",
+    "Action": "Buy",
+    "Shares_Change": 1461658.0,
+    "Weight_Change": 0.22
+  },
+  {
+    "Date": "2027-01-04",
+    "ETF_Ticker": "BLOK",
+    "Stock_Ticker": "BLSH",
+    "Company_Name": "Bullish",
+    "Action": "Buy",
+    "Shares_Change": 147156.0,
+    "Weight_Change": 0.61
+  },
+  {
+    "Date": "2027-01-04",
+    "ETF_Ticker": "BLOK",
+    "Stock_Ticker": "BLK",
+    "Company_Name": "Blackrock Inc",
     "Action": "Sell",
-    "Shares_Change": -604020.0,
-    "Weight_Change": -0.09
+    "Shares_Change": -3911.0,
+    "Weight_Change": -0.68
+  },
+  {
+    "Date": "2027-01-04",
+    "ETF_Ticker": "BLOK",
+    "Stock_Ticker": "AGPXX",
+    "Company_Name": "Invesco Government & Agency Portfolio 12/31/2031",
+    "Action": "Sell",
+    "Shares_Change": -721370.0,
+    "Weight_Change": -0.1
   }
 ]

@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-31T15:30:50.880346-05:00",
+  "generated_at": "2027-01-01T15:49:57.643638-05:00",
   "timezone": "America/New_York",
   "sources": {
     "JEPI": {
       "fetch": "ok",
       "provider": "J.P. Morgan Asset Management",
-      "as_of_date": "2026-12-30",
+      "as_of_date": "2026-12-31",
       "rows": 119,
       "source_url": "https://am.jpmorgan.com/FundsMarketingHandler/excel?country=us&cusip=46641Q332&locale=en-US&role=adv&type=dailyETFHoldings",
-      "sha256": "d045cdaaecc69150ee846c4f0a0b10f200b81431ddbc9fd4cc9f34542f07325e",
+      "sha256": "ad2f2b7db81602e9895ad8fd5382ce04eee3f1f3956818afa7096c0d0d4ef5c4",
       "state": "delta_ready",
-      "latest_as_of": "2026-12-30",
-      "previous_as_of": "2026-12-29",
-      "trade_rows": 118
+      "latest_as_of": "2026-12-31",
+      "previous_as_of": "2026-12-30",
+      "trade_rows": 117
     },
     "DFAC": {
       "fetch": "ok",
@@ -32,7 +32,7 @@
       "as_of_date": "2026-12-30",
       "rows": 101,
       "source_url": "https://www.capitalgroup.com/api/investments/investment-service/v1/etfs/cggr/download/daily-holdings?audience=advisor",
-      "sha256": "21f722fc2371ead4435f6cab4b62027cf0472d52a174003535654e331ee40d0d",
+      "sha256": "80cb7204873dc94b78c64524194a845958021a8d59f9c2a0e78e2443ebead7e1",
       "state": "delta_ready",
       "latest_as_of": "2026-12-30",
       "previous_as_of": "2026-12-29",
@@ -53,14 +53,14 @@
     "BLOK": {
       "fetch": "ok",
       "provider": "Amplify ETFs",
-      "as_of_date": "2026-12-31",
+      "as_of_date": "2027-01-04",
       "rows": 48,
       "source_url": "https://amplifyetfs.com/blok-holdings/",
-      "sha256": "c70ac46c79126d97f98b6b4f264f4ddc3055fda2da412de3e5769d01f00b5586",
+      "sha256": "e8e57872085e4e09c0ffc7602b0358ceafa0bf12d91436fe8feaede8cb32c222",
       "state": "delta_ready",
-      "latest_as_of": "2026-12-31",
-      "previous_as_of": "2026-12-30",
-      "trade_rows": 3
+      "latest_as_of": "2027-01-04",
+      "previous_as_of": "2026-12-31",
+      "trade_rows": 4
     }
   }
 }
