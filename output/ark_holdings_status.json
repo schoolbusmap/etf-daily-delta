@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-31T08:41:44.420905+00:00",
+  "generated_at_utc": "2027-01-01T09:13:13.499366+00:00",
   "source": "ARK official Full Holdings CSV",
   "funds": {
     "ARKK": {
@@ -9,9 +9,9 @@
       "previous_reported_date": "2026-12-31",
       "row_count": 40,
       "saved": false,
-      "sha256": "37c44f427de09a7a848a12a50e43ce0963be4f6a4aafb7310a62c75d60f20fdc",
+      "sha256": "ab57826f33b2ce975a315d3029216e2466a26d8f7fca09d260078bac5cbfca9f",
       "content_type": "application/octet-stream",
-      "fetched_at_utc": "2026-12-31T08:41:43.254522+00:00"
+      "fetched_at_utc": "2027-01-01T09:13:12.924454+00:00"
     },
     "ARKQ": {
       "fund": "ARKQ",
@@ -22,7 +22,7 @@
       "saved": false,
       "sha256": "150b00588c7a5b75d822fb74fd959358cdae32994ddd7d88ff53f7f1d12b1d80",
       "content_type": "application/octet-stream",
-      "fetched_at_utc": "2026-12-31T08:41:43.467154+00:00"
+      "fetched_at_utc": "2027-01-01T09:13:13.068616+00:00"
     },
     "ARKW": {
       "fund": "ARKW",
@@ -33,7 +33,7 @@
       "saved": false,
       "sha256": "5841809321c54e519c2aa08f97436c4db2a1a9636efd7748e9bb8d724ef993e3",
       "content_type": "application/octet-stream",
-      "fetched_at_utc": "2026-12-31T08:41:43.760312+00:00"
+      "fetched_at_utc": "2027-01-01T09:13:13.161708+00:00"
     },
     "ARKG": {
       "fund": "ARKG",
@@ -42,9 +42,9 @@
       "previous_reported_date": "2026-12-31",
       "row_count": 34,
       "saved": false,
-      "sha256": "837c143f8003e6eed9ad611bf0039e934b610c9bbc077e61af7ef7346004935d",
+      "sha256": "523478da82bee34b208329c361b81da8c2978e75e6e5d44ffbd802a3e713ea07",
       "content_type": "application/octet-stream",
-      "fetched_at_utc": "2026-12-31T08:41:43.978389+00:00"
+      "fetched_at_utc": "2027-01-01T09:13:13.231700+00:00"
     },
     "ARKF": {
       "fund": "ARKF",
@@ -55,7 +55,7 @@
       "saved": false,
       "sha256": "69b5a4b9eaa0c13027de9abc5f24a6c635f86c9aa87274ee906d9c0900b0f147",
       "content_type": "application/octet-stream",
-      "fetched_at_utc": "2026-12-31T08:41:44.197528+00:00"
+      "fetched_at_utc": "2027-01-01T09:13:13.361592+00:00"
     },
     "ARKX": {
       "fund": "ARKX",
@@ -66,7 +66,7 @@
       "saved": false,
       "sha256": "bd7db5fc64fd0b1f9696d977e68a802e6d8eb1e329b63c8bc73340226bd377c9",
       "content_type": "application/octet-stream",
-      "fetched_at_utc": "2026-12-31T08:41:44.420806+00:00"
+      "fetched_at_utc": "2027-01-01T09:13:13.499296+00:00"
     }
   },
   "notes": [
